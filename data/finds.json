@@ -508,7 +508,7 @@
  "f854a6b18": {
   "approx": true,
   "back": "pad",
-  "checked": "2026-11-02",
+  "checked": "2026-11-29",
   "h24": true,
   "img": "4002b1480f65b0d098d3fb75f78c2e8a",
   "name": "KAB/StolComfort bevakningsstol 24/7 med nackstöd",
@@ -517,8 +517,8 @@
   "note": "auktionen slutade utan bud 14 okt · köpförfrågan möjlig · hämtas i Hägersten",
   "photoUrl": "",
   "price": 4000,
-  "state": "unv",
-  "stock": "1 st",
+  "state": "out",
+  "stock": "Avslutad utan bud",
   "store": "Tradera, privat, Hägersten",
   "tall": true,
   "tier": "Premium",
@@ -820,5 +820,28 @@
   "condSrc": "båda",
   "condNote": "säljaren: perfekt skick, fotot ser fräscht ut",
   "img": "1fc6e3cd1ca42468a463c69e75b28515"
+ },
+ "f239334c2": {
+  "name": "Kinnarps 8000 Synchrone, hög rygg (utan nackstöd)",
+  "url": "https://www.blocket.se/recommerce/forsale/item/28601472",
+  "store": "Blocket, privat, Hägersten",
+  "stock": "1 st",
+  "state": "few",
+  "tier": "Bra",
+  "value": 4,
+  "price": 1300,
+  "approx": false,
+  "note": "hämtas i Hägersten · utan arm- och nackstöd · BBS Kinnarps-nackstöd 1 244 kr ger ca 2 544 kr totalt",
+  "back": "pad",
+  "tall": true,
+  "neck": "opt",
+  "neckNote": "BBS säljer nackstöd till Kinnarps 6000/8000 för 1 244 kr",
+  "why": "Kinnarps 8000 med hög stoppad rygg att hämta i Stockholm för 1 300 kr; med BBS nackstöd blir den en billig variant av toppval 2.",
+  "checked": "2026-11-29",
+  "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28601472/f18dc158-7d14-48ff-9fbe-1b801cfbc8c7",
+  "cond": "good",
+  "condSrc": "foto",
+  "condNote": "fotot: hel klädsel, inget synligt slitage",
+  "img": "ff00fb5154002f673d81962ad817e5d5"
  }
 }
