@@ -1,7 +1,22 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 1 dec 2026, ca 08.30",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 1 dec 2026, ca 14.00",
  "footer": "Sedan i går kväll har Kinnarps 9000 med nackstöd (ljusblå) hos Rekomo i Göteborg tagit slut, och övriga butikspriser är oförändrade. CDON är kontrollerat i Chrome: Leap V2 8 563 kr och Aeron 6 690 kr finns kvar. Nytt på CDON: en renoverad Steelcase Leap V2 i grått för 7 618 kr med 60 månaders garanti, och en ny Ergoff Coreza 24/7 med hög rygg och nackstöd för 9 936 kr med fri frakt. På Blocket finns en RH Mereo 220 utan nackstöd för 2 500 kr att hämta i Märsta, och på Tradera en sliten Kinnarps 9000 med nackstöd på auktion (frakt 499 kr). Toppvalen är desamma.",
  "IN": [
+  {
+   "name": "RH Extend 120, ny, nackstöd",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-120-uni-31107/",
+   "store": "Rekomo",
+   "stock": "4 i lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 3,
+   "price": 9988,
+   "note": "7 990 exkl. moms · ny · svart tyg · fri frakt över 5 000 exkl.",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Slut sedan 22 nov ca 17.45 (Ej i lager). Helt ny Extend i tyg med nackstöd, precis under budget. Bevaka om den kommer in igen."
+  },
   {
    "name": "HÅG H05, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-h05-5639/",
@@ -80,7 +95,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "321 i lager",
+   "stock": "315 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -556,7 +571,8 @@
    "why": "Leap finns inte i lager i Sverige just nu. Med Atlas-nackstöd blir det cirka 9 760 kr före frakt, så den ryms bara om frakten till Sverige är låg.",
    "cond": "new",
    "condSrc": "text",
-   "condNote": "Offeco: skick A, renoverad"
+   "condNote": "Offeco: skick A, renoverad",
+   "missing": "2026-12-01T13:00:02.051Z"
   },
   {
    "name": "RH Extend 120, stor hög rygg",
@@ -1408,21 +1424,6 @@
    "missing": "2026-11-22T18:47:47.169Z"
   },
   {
-   "name": "RH Extend 120, ny, nackstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-120-uni-31107/",
-   "store": "Rekomo",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Mycket bra",
-   "value": 3,
-   "price": 9988,
-   "note": "7 990 exkl. moms · ny · svart tyg · fri frakt över 5 000 exkl.",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Slut sedan 22 nov ca 17.45 (Ej i lager). Helt ny Extend i tyg med nackstöd, precis under budget. Bevaka om den kommer in igen."
-  },
-  {
    "name": "RH Extend med arm- och nackstöd, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681-15531/",
    "store": "Rekomo",
@@ -1975,5 +1976,5 @@
    "where": "BBS, Solna · 1 i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-01T07:30:04.664Z"
+ "autoChecked": "2026-12-01T13:00:02.051Z"
 }
