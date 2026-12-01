@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 1 dec 2026, ca 08.30",
- "footer": "Sedan i morse är butikernas priser och lager oförändrade. Sidorna som datorn inte kunde läsa är kontrollerade i Chrome och oförändrade: Leap V2 8 563 kr och Aeron 6 690 kr på CDON (båda i lager, leverans 7–11 dec), Lomax 24/7 6 624 kr (11 i lager) och Logic 400 hos Cirkulärfabriken 5 995 kr exkl. moms. Toppvalen är desamma: RH Logic 400, Kinnarps 6000/8000 med nackstöd och RH Mereo 220, alla hos BBS. Nytt på Blocket: en helt ny RH Extend 220 med hög rygg och nackstöd för 8 625 kr i Mölndal, frakt enligt överenskommelse med säljaren (ej verifierat). Tradera och Marketplace gav inget nytt som passar; KAB Seating Director-auktionen (utrop 5 000 kr) slutar i natt kl. 00.36 utan bud.",
+ "footer": "Sedan i går kväll har Kinnarps 9000 med nackstöd (ljusblå) hos Rekomo i Göteborg tagit slut, och övriga butikspriser är oförändrade. CDON är kontrollerat i Chrome: Leap V2 8 563 kr och Aeron 6 690 kr finns kvar. Nytt på CDON: en renoverad Steelcase Leap V2 i grått för 7 618 kr med 60 månaders garanti, och en ny Ergoff Coreza 24/7 med hög rygg och nackstöd för 9 936 kr med fri frakt. På Blocket finns en RH Mereo 220 utan nackstöd för 2 500 kr att hämta i Märsta, och på Tradera en sliten Kinnarps 9000 med nackstöd på auktion (frakt 499 kr). Toppvalen är desamma.",
  "IN": [
   {
    "name": "HÅG H05, svart tyg",
@@ -378,7 +378,7 @@
    "tier": "Premium",
    "value": 3,
    "price": 8563,
-   "note": "inkl. moms · leverans 19–25 nov · öppet köp till 7 jan",
+   "note": "inkl. moms · leverans 9–11 dec · öppet köp till 7 jan",
    "back": "pad",
    "tall": true,
    "neck": "no",
@@ -396,7 +396,7 @@
    "tier": "Premium",
    "value": 5,
    "price": 6690,
-   "note": "inkl. moms · storlek B · skick A · leverans 19–25 nov · öppet köp till 7 jan",
+   "note": "inkl. moms · storlek B · skick A · leverans 9–11 dec · öppet köp till 7 jan",
    "back": "mesh",
    "tall": true,
    "neck": "no",
@@ -404,6 +404,44 @@
    "cond": "new",
    "condSrc": "text",
    "condNote": "Offeco: skick A"
+  },
+  {
+   "name": "Steelcase Leap V2, renoverad, grå",
+   "url": "https://cdon.se/produkt/steelcase-leap-v2-gra-74e24b59e227523a/",
+   "store": "CDON (renoverad, Pre-Owned)",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Premium",
+   "value": 4,
+   "price": 7618,
+   "note": "inkl. moms · leverans ca 11 dec · 60 mån garanti · öppet köp till 7 jan",
+   "back": "pad",
+   "tall": true,
+   "neck": "no",
+   "why": "Ny i listan. Renoverad Leap V2 med ny grå klädsel, ny gasfjäder och nya armkuddar, 945 kr billigare än den svarta. Inget nackstöd.",
+   "cond": "new",
+   "condSrc": "text",
+   "condNote": "renoverad, ny klädsel"
+  },
+  {
+   "name": "Ergoff Coreza 24/7, textil (ny)",
+   "url": "https://cdon.se/produkt/ergoff-coreza-24-7-kontorsstol-textil-med-glidfotter-svart-dd55b30bca415333/",
+   "store": "CDON (säljs av CS Megastore)",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Specialfall",
+   "value": 3,
+   "price": 9936,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · leverans 9–14 dec · öppet köp till 7 jan",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat enligt produktbilden",
+   "why": "Ny i listan. Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd, precis under 10 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända. Läderversionen kostar 9 640 kr.",
+   "h24": true,
+   "cond": "new",
+   "condSrc": "text",
+   "condNote": "ny stol"
   }
  ],
  "UNV": [
