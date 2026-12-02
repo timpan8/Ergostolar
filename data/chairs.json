@@ -1,7 +1,26 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 2 dec 2026, ca 08.00",
- "footer": "Nytt i kväll: BBS har fått in en RH Logic 400 Elite (RH:s 24/7-version) med nackstöd och nya armstöd för 9 369 kr. Den ersätter Mereo 220 som tredje toppval. Steelcase Leap V2 hos Offeco i Nederländerna är borttagen (sidan ger 404) och har flyttats till Slutsålt. CDON är kontrollerat i Chrome: Leap V2 8 563 kr, Aeron 6 690 kr, renoverad Leap V2 7 618 kr och Ergoff Coreza 24/7 9 936 kr finns kvar till samma pris. På Blocket finns en servad Kinnarps 6000/8000 med nackstöd för 4 995 kr inklusive leverans från Kista. Tradera och Marketplace gav inget nytt i Stockholmsområdet.",
+ "footer": "Nytt i morse: BBS har fått in en RH Extend 220 med nackstöd och nya armstöd för 4 994 kr. Den ersätter Kinnarps 6000/8000 som toppvalet Mest stol för pengarna. CDON är kontrollerat i Chrome: Leap V2 8 563 kr, Aeron 6 690 kr och renoverad Leap V2 7 618 kr är oförändrade, Ergoff Coreza 24/7 har sjunkit marginellt till 9 926 kr. På Blocket finns en Kinnarps 9000 med nackstöd och 4D-armstöd för 2 500 kr i Sollentuna, och på Marketplace en Kinnarps 8000 för 1 300 kr i Stockholm. Tradera gav inget nytt i Stockholmsområdet.",
  "IN": [
+  {
+   "name": "RH Extend 220 med nackstöd, nya armstöd",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-extend-220-nya-armstod",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 5,
+   "price": 4994,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan. Hög stoppad rygg i svart tyg, nackstöd och helt nya armstöd för knappt 5 000 kr – billigaste stolen med nackstöd som ingår från en seriös butik. Testad och rengjord.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: rent, inget synligt slitage"
+  },
   {
    "name": "RH Logic 400 Elite 24/7, nya armstöd",
    "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-logic-400-elite-nya-armstod-1",
@@ -467,7 +486,7 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 9936,
+   "price": 9926,
    "note": "inkl. moms · ny, inte begagnad · fri frakt · leverans 9–14 dec · öppet köp till 7 jan",
    "back": "pad",
    "tall": true,
@@ -1982,12 +2001,10 @@
   },
   {
    "label": "Mest stol för pengarna",
-   "price": 6863,
-   "priceNote": "5 619 kr för stolen + 1 244 kr för BBS nackstöd",
-   "text": "Kinnarps med hög stoppad rygg och ny klädsel, med BBS eget Kinnarps-nackstöd (30 i lager) blir det knappt 6 900 kr. Tolv finns i lager. Ersätter Kinnarps med nackstöd hos BBS, som tog slut i dag. Ring BBS (08-85 92 00) och be om stol med nackstöd.",
-   "where": "BBS, Solna · 12 i lager · 6 mån garanti · leverans i hela Sverige",
-   "name": "Kinnarps 6000/8000, omklädd, hög rygg",
-   "store": "BBS"
+   "name": "RH Extend 220 med nackstöd, nya armstöd",
+   "store": "BBS",
+   "text": "RH Extend 220 med hög stoppad rygg, nackstöd som ingår och helt nya armstöd för 4 994 kr – nyinkommen hos BBS och tusentals kronor billigare än Rekomos Extend 220 (8 625 kr). Ersätter Kinnarps 6000/8000 hos BBS, som kräver köpt nackstöd för totalt cirka 6 860 kr.",
+   "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   },
   {
    "label": "24/7-stol i lager",
