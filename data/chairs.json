@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 2 dec 2026, ca 08.00",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 2 dec 2026, ca 12.45",
  "footer": "Nytt i morse: BBS har fått in en RH Extend 220 med nackstöd och nya armstöd för 4 994 kr. Den ersätter Kinnarps 6000/8000 som toppvalet Mest stol för pengarna. CDON är kontrollerat i Chrome: Leap V2 8 563 kr, Aeron 6 690 kr och renoverad Leap V2 7 618 kr är oförändrade, Ergoff Coreza 24/7 har sjunkit marginellt till 9 926 kr. På Blocket finns en Kinnarps 9000 med nackstöd och 4D-armstöd för 2 500 kr i Sollentuna, och på Marketplace en Kinnarps 8000 för 1 300 kr i Stockholm. Tradera gav inget nytt i Stockholmsområdet.",
  "IN": [
   {
@@ -61,7 +61,7 @@
    "name": "HÅG H05, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-h05-5639/",
    "store": "Rekomo, Malmö",
-   "stock": "3 i lager",
+   "stock": "4 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -784,7 +784,7 @@
    "name": "Kinnarps Capella, mörkgrå",
    "url": "https://www.rekomo.se/produkt/kontorsstol-capella-27010/",
    "store": "Rekomo, Stockholm m.fl.",
-   "stock": "5 i lager",
+   "stock": "3 i lager",
    "state": "unv",
    "tier": "Bra",
    "value": 3,
@@ -2014,5 +2014,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-02T07:00:04.457Z"
+ "autoChecked": "2026-12-02T11:45:02.613Z"
 }
