@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 1 dec 2026, ca 18.00",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 2 dec 2026, ca 08.00",
  "footer": "Nytt i kväll: BBS har fått in en RH Logic 400 Elite (RH:s 24/7-version) med nackstöd och nya armstöd för 9 369 kr. Den ersätter Mereo 220 som tredje toppval. Steelcase Leap V2 hos Offeco i Nederländerna är borttagen (sidan ger 404) och har flyttats till Slutsålt. CDON är kontrollerat i Chrome: Leap V2 8 563 kr, Aeron 6 690 kr, renoverad Leap V2 7 618 kr och Ergoff Coreza 24/7 9 936 kr finns kvar till samma pris. På Blocket finns en servad Kinnarps 6000/8000 med nackstöd för 4 995 kr inklusive leverans från Kista. Tradera och Marketplace gav inget nytt i Stockholmsområdet.",
  "IN": [
   {
@@ -836,7 +836,8 @@
    "why": "Produktsidan är borttagen hos Offeco (404) sedan 1 dec.",
    "cond": "new",
    "condSrc": "text",
-   "condNote": "Offeco: skick A, renoverad"
+   "condNote": "Offeco: skick A, renoverad",
+   "missing": "2026-12-02T07:00:04.457Z"
   },
   {
    "name": "Kinnarps 9000 med nackstöd, ljusblå",
@@ -1996,5 +1997,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-01T17:00:02.174Z"
+ "autoChecked": "2026-12-02T07:00:04.457Z"
 }
