@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 3 dec 2026, ca 19.15",
- "footer": "Morgonkollen: Yllws renoverade Mereo 220 (5 250 kr) är ledig igen efter att ha varit reserverad. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, Aeron 6 690 kr och renoverad Leap V2 7 618 kr är oförändrade, Ergoff Coreza 24/7 kostar nu 9 926 kr (−10 kr). Lomax 24/7 Camira och Cirkulärfabrikens Logic 400 är oförändrade. Nya fynd: en Kinnarps 9000 med nackstöd för 2 500 kr att hämta i Tureberg (Sollentuna) och en Kinnarps 8000 med extra hög rygg för 2 900 kr i Enskededalen. Toppvalen är oförändrade.",
+ "footer": "Kvällskollen: datorns kontroller hittade inga pris- eller lagerändringar. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, renoverad Leap V2 7 618 kr och Aeron 6 690 kr är oförändrade, Ergoff Coreza 24/7 kostar nu 9 932 kr (+6 kr). Nytt fynd: en Kinnarps 8000 Synchrone med nackstöd och hög stoppad rygg för 2 000 kr att hämta i Järfälla. Tradera gav inget nytt som passar. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "RH Mereo 220, hög rygg",
@@ -508,7 +508,7 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 9926,
+   "price": 9932,
    "note": "inkl. moms · ny, inte begagnad · fri frakt · leverans 9–14 dec · öppet köp till 7 jan",
    "back": "pad",
    "tall": true,
