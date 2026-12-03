@@ -1137,7 +1137,8 @@
   "photoUrl": "https://scontent.fbma5-1.fna.fbcdn.net/v/t39.84726-6/938503500_2189411911664687_8824080575850624197_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=C7U16S4DavYQ7kNvwEEQ0gW&_nc_oc=AdoR-pxHghU0dNTWF85AU1il-B-GyxZJcZ46t5tpde7yVgRcMqwMqcq-6-GKY_p5xEg&_nc_zt=14&_nc_ht=scontent.fbma5-1.fna&_nc_gid=06B_gW4emP9_RFgbDaG1jA&_nc_ss=7b3a8&oh=00_AQXXhWtR433HRYu_pm668nnc2KS44qBs-Rr28tCgQ4hFMQ&oe=6B16DB03",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "fotot: ren svart klädsel, inget synligt slitage"
+  "condNote": "fotot: ren svart klädsel, inget synligt slitage",
+  "img": "1c9cfcdc4eb60c879555a953add53b3b"
  },
  "f2b4158be": {
   "name": "Kinnarps 8000, extra hög rygg (utan nackstöd)",
@@ -1158,7 +1159,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28712549/3653b3d3-87f5-4424-a5e7-5199f15c668e",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: mycket fin, fotot utan synligt slitage"
+  "condNote": "säljaren: mycket fin, fotot utan synligt slitage",
+  "img": "f239ce03f9a4b1c730688bcee3a869dd"
  },
  "f6f979ffe": {
   "name": "Kinnarps med nackstöd och armstöd, blå",
@@ -1180,6 +1182,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28669526/1e3f90e6-78c7-4224-bc28-357fb2b89e46",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: bra skick, varsamt använd"
+  "condNote": "säljaren: bra skick, varsamt använd",
+  "img": "67c0745d589c262fe4298c470dddba58"
  }
 }
