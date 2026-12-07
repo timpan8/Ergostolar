@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 7 dec 2026, ca 09.00",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 7 dec 2026, ca 10.45",
  "footer": "Morgonkollen: datorns kontroll 07:40 hoppades över (låskrock i jobbköraren), så pris och lager är från i går 17.45. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr och Ergoff Coreza 24/7 9 955 kr är oförändrade och i lager. På Marketplace har två Kinnarps med hög stoppad rygg i Stockholm tillkommit (2 500 kr och 400 kr, båda utan nackstöd – kan köpas till hos BBS). Tradera har inget nytt som passar: en Sverigestolen 814 (24-timmarsstol med nackstöd, 3 500 kr) kan bara hämtas i Jönköping. Toppvalen är oförändrade.",
  "IN": [
   {
@@ -26,8 +26,8 @@
    "name": "Kinnarps 6000/8000, grå, hög rygg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11113/",
    "store": "Rekomo, Göteborg",
-   "stock": "3 i lager",
-   "state": "in",
+   "stock": "2 i lager",
+   "state": "few",
    "tier": "Bra",
    "value": 3,
    "price": 2488,
@@ -41,8 +41,8 @@
    "name": "Kinnarps 6000/8000, omklädd, hög rygg, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-omkladd-11113-35698/",
    "store": "Rekomo",
-   "stock": "3 i lager",
-   "state": "in",
+   "stock": "2 i lager",
+   "state": "few",
    "tier": "Bra",
    "value": 4,
    "price": 4613,
@@ -856,7 +856,7 @@
    "name": "Kinnarps Capella, mörkgrå",
    "url": "https://www.rekomo.se/produkt/kontorsstol-capella-27010/",
    "store": "Rekomo, Stockholm m.fl.",
-   "stock": "3 i lager",
+   "stock": "6 i lager",
    "state": "unv",
    "tier": "Bra",
    "value": 3,
@@ -2019,5 +2019,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-07T08:00:02.493Z"
+ "autoChecked": "2026-12-07T09:45:02.620Z"
 }
