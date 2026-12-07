@@ -1,7 +1,27 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 6 dec 2026, ca 17.45",
- "footer": "Kvällskollen: datorns kontroll av 117 stolar hittade inga pris- eller lagerändringar. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, renoverad Leap V2 7 618 kr och Aeron 6 690 kr är oförändrade och i lager; Ergoff Coreza 24/7 har sjunkit 4 kr till 9 955 kr. På Tradera har KAB Seating Director i svart läder (hög rygg och nackstöd) lagts upp igen för 4 000 kr, men den kan bara hämtas i Vittsjö i Skåne och passar därför inte. Inga nya Marketplace-annonser i Stockholmsområdet sedan morgonen som passar. Toppvalen är oförändrade.",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 7 dec 2026, ca 09.00",
+ "footer": "Morgonkollen: datorns kontroll 07:40 hoppades över (låskrock i jobbköraren), så pris och lager är från i går 17.45. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr och Ergoff Coreza 24/7 9 955 kr är oförändrade och i lager. På Marketplace har två Kinnarps med hög stoppad rygg i Stockholm tillkommit (2 500 kr och 400 kr, båda utan nackstöd – kan köpas till hos BBS). Tradera har inget nytt som passar: en Sverigestolen 814 (24-timmarsstol med nackstöd, 3 500 kr) kan bara hämtas i Jönköping. Toppvalen är oförändrade.",
  "IN": [
+  {
+   "name": "Steelcase Leap V2, skick A",
+   "url": "https://offeco.nl/sv/steelcase-leap-v2-svart-s-04.1/",
+   "store": "Offeco, Nederländerna",
+   "stock": "Borttagen",
+   "state": "in",
+   "tier": "Premium",
+   "value": 4,
+   "price": 7300,
+   "approx": true,
+   "note": "665,50 € (550 € exkl.) · 60 mån garanti · frakt till Sverige ej angiven",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "+ca 2 460 kr (223,85 €)",
+   "why": "Produktsidan är borttagen hos Offeco (404) sedan 1 dec.",
+   "cond": "new",
+   "condSrc": "text",
+   "condNote": "Offeco: skick A, renoverad"
+  },
   {
    "name": "Kinnarps 6000/8000, grå, hög rygg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11113/",
@@ -889,27 +909,6 @@
   }
  ],
  "OUT": [
-  {
-   "name": "Steelcase Leap V2, skick A",
-   "url": "https://offeco.nl/sv/steelcase-leap-v2-svart-s-04.1/",
-   "store": "Offeco, Nederländerna",
-   "stock": "Borttagen",
-   "state": "out",
-   "tier": "Premium",
-   "value": 4,
-   "price": 7300,
-   "approx": true,
-   "note": "665,50 € (550 € exkl.) · 60 mån garanti · frakt till Sverige ej angiven",
-   "back": "pad",
-   "tall": true,
-   "neck": "opt",
-   "neckNote": "+ca 2 460 kr (223,85 €)",
-   "why": "Produktsidan är borttagen hos Offeco (404) sedan 1 dec.",
-   "cond": "new",
-   "condSrc": "text",
-   "condNote": "Offeco: skick A, renoverad",
-   "missing": "2026-12-02T07:00:04.457Z"
-  },
   {
    "name": "Kinnarps 9000 med nackstöd, ljusblå",
    "url": "https://www.rekomo.se/produkt/kinnarps-kontorsstol-9000-2-30787/",
@@ -2020,5 +2019,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-06T16:45:03.160Z"
+ "autoChecked": "2026-12-07T08:00:02.493Z"
 }
