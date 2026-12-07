@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 7 dec 2026, ca 18.45",
- "footer": "Morgonkollen: datorns kontroll 07:40 hoppades över (låskrock i jobbköraren), så pris och lager är från i går 17.45. CDON är kontrollerat i Chrome – Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr och Ergoff Coreza 24/7 9 955 kr är oförändrade och i lager. På Marketplace har två Kinnarps med hög stoppad rygg i Stockholm tillkommit (2 500 kr och 400 kr, båda utan nackstöd – kan köpas till hos BBS). Tradera har inget nytt som passar: en Sverigestolen 814 (24-timmarsstol med nackstöd, 3 500 kr) kan bara hämtas i Jönköping. Toppvalen är oförändrade.",
+ "footer": "Kvällskollen: datorns kontroll 17.40 blev försenad av låskrock men gick 18.45 – inga prisändringar och inget slutsålt. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr, Ergoff Coreza 24/7 9 955 kr). Nytt hos BBS: Kinnarps 8000 Plus, omklädd, 6 244 kr (nackstöd +1 244 kr). Bland fynden har tre Kinnarps med nackstöd i Stockholm tillkommit på Blocket för 2 000–2 500 kr – bäst är en 8000 Synchrone i Solna med klädsel i nyskick. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "Steelcase Leap V2, skick A",
@@ -35,7 +35,10 @@
    "back": "pad",
    "tall": true,
    "neck": "unk",
-   "why": "I lager igen, tre i Göteborg. Billig Kinnarps med hög rygg, men sliten och nackstöd anges inte."
+   "why": "I lager igen, tre i Göteborg. Billig Kinnarps med hög rygg, men sliten och nackstöd anges inte.",
+   "cond": "worn",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 3/5, synligt slitage"
   },
   {
    "name": "Kinnarps 6000/8000, omklädd, hög rygg, svart",
@@ -50,7 +53,10 @@
    "back": "pad",
    "tall": true,
    "neck": "no",
-   "why": "Ny i listan. Ny klädsel och hög rygg till lågt pris, men inget nackstöd ingår enligt Rekomos lista."
+   "why": "Ny i listan. Ny klädsel och hög rygg till lågt pris, men inget nackstöd ingår enligt Rekomos lista.",
+   "cond": "new",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 5/5, kläs om efter beställning"
   },
   {
    "name": "RH Mereo 220, hög rygg",
@@ -368,6 +374,25 @@
    "cond": "new",
    "condSrc": "båda",
    "condNote": "omklädd i nytt tyg"
+  },
+  {
+   "name": "Kinnarps 8000 Plus, omklädd, hög rygg",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-kinnarps-8000-armstod",
+   "store": "BBS, Solna",
+   "stock": "i lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 3,
+   "price": 6244,
+   "note": "nypris 12 500 · armstöd i skinn · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "+1 244 kr (BBS nackstöd till Kinnarps)",
+   "why": "Nyinkommen hos BBS: Kinnarps 8000 Plus med hög rygg, ny svart klädsel och armstöd i skinn. Inget nackstöd på bilden – med BBS nackstöd cirka 7 490 kr, alltså dyrare än BBS omklädda 6000/8000 (ca 6 860 kr totalt).",
+   "cond": "good",
+   "condSrc": "båda",
+   "condNote": "BBS: gott skick, normalt bruksslitage; ny klädsel"
   },
   {
    "name": "Savo XO, hög rygg",
