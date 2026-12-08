@@ -1,7 +1,23 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 7 dec 2026, ca 18.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 07.45",
  "footer": "Kvällskollen: datorns kontroll 17.40 blev försenad av låskrock men gick 18.45 – inga prisändringar och inget slutsålt. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr, Ergoff Coreza 24/7 9 955 kr). Nytt hos BBS: Kinnarps 8000 Plus, omklädd, 6 244 kr (nackstöd +1 244 kr). Bland fynden har tre Kinnarps med nackstöd i Stockholm tillkommit på Blocket för 2 000–2 500 kr – bäst är en 8000 Synchrone i Solna med klädsel i nyskick. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
  "IN": [
+  {
+   "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
+   "url": "https://factory.yllw.com/en/rh/kontorsstol-logic-400-hog-rygg-9",
+   "store": "Yllw Factory",
+   "stock": "Slut",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 2,
+   "price": 9375,
+   "note": "7 500 exkl. moms · skick 4/5 · 3 års garanti · frakt ej angiven · sidan visar också 10 725 kr utan etikett (ca ×1,43) som kan vara slutpriset, bekräfta med Yllw",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Ny i listan. Höjdjusterbart nackstöd ingår, men med frakt kan den hamna över 10 000 kr.",
+   "h24m": true
+  },
   {
    "name": "Steelcase Leap V2, skick A",
    "url": "https://offeco.nl/sv/steelcase-leap-v2-svart-s-04.1/",
@@ -26,7 +42,7 @@
    "name": "Kinnarps 6000/8000, grå, hög rygg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11113/",
    "store": "Rekomo, Göteborg",
-   "stock": "2 i lager",
+   "stock": "1 i lager",
    "state": "few",
    "tier": "Bra",
    "value": 3,
@@ -1139,22 +1155,6 @@
    "why": "Slut sedan 21 nov. Extend med armstöd, nackstöd kan köpas till."
   },
   {
-   "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
-   "url": "https://factory.yllw.com/en/rh/kontorsstol-logic-400-hog-rygg-9",
-   "store": "Yllw Factory",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Mycket bra",
-   "value": 2,
-   "price": 9375,
-   "note": "7 500 exkl. moms · skick 4/5 · 3 års garanti · frakt ej angiven · sidan visar också 10 725 kr utan etikett (ca ×1,43) som kan vara slutpriset, bekräfta med Yllw",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Ny i listan. Höjdjusterbart nackstöd ingår, men med frakt kan den hamna över 10 000 kr.",
-   "h24m": true
-  },
-  {
    "name": "Kinnarps 9000 med nackstöd i läder, svart tyg",
    "url": "https://factory.yllw.com/en/kinnarps/kontorsstol-9000-59",
    "store": "Yllw Factory",
@@ -2044,5 +2044,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-07T17:45:04.108Z"
+ "autoChecked": "2026-12-08T06:45:03.406Z"
 }

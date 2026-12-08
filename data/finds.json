@@ -1293,7 +1293,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/default/item/28824919/f4637f33-8b9f-4282-aad3-253b07adea68",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: klädsel i nyskick, svaga repor på armstöd"
+  "condNote": "säljaren: klädsel i nyskick, svaga repor på armstöd",
+  "img": "b561d9edd1844874294121365dc7754f"
  },
  "fe801e60c": {
   "name": "Kinnarps 8000 med nackstöd, grå",
@@ -1314,7 +1315,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/default/item/28830708/5dd09657-8053-4635-96aa-586ed33b51f7",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nyskick, fri från slitage"
+  "condNote": "säljaren: nyskick, fri från slitage",
+  "img": "9a7fa2ca706e871273479a859545e0bb"
  },
  "fe2a74d7b": {
   "name": "Kinnarps 9000 med nackstöd, svart",
@@ -1335,7 +1337,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/default/item/28807398/60d3d6e0-ec11-4af6-b381-1d9468a8057a",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: mycket fint skick"
+  "condNote": "säljaren: mycket fint skick",
+  "img": "8706accab99cc5d1f1c1a6f68c4f538f"
  },
  "f673926dc": {
   "name": "RH Logic 400 med nackstöd, servad",
@@ -1357,7 +1360,8 @@
   "cond": "unk",
   "condSrc": "text",
   "condNote": "servad, skick ej angivet",
-  "h24m": true
+  "h24m": true,
+  "img": "a3910d7294eb662a06715b4253ee5fa2"
  },
  "f6321a7e2": {
   "name": "Kinnarps 6000/8000, lång rygg, omklädd",
@@ -1378,6 +1382,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/default/item/28832241/2213b560-c4ca-4686-9375-26bfca7e3728",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: servad och omklädd"
+  "condNote": "säljaren: servad och omklädd",
+  "img": "0e7b9b8d88801b844b60abcc205872c0"
  }
 }
