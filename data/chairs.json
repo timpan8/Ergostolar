@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 19.45",
- "footer": "Morgonkollen: datorns kontroll 07:45 hittade inga prisändringar och inget slutsålt; Yllws Logic 400 med nackstöd (9 375 kr) är i lager igen. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr), Ergoff Coreza 24/7 kostar nu 9 949 kr. BBS nya kandidater (Logic 400, Logic 400 Elite, Extend 220, Capella X, Kinnarps 9000) är alla slutsålda. Nya fynd i Stockholm: två Kinnarps med nackstöd på Facebook (2 000 kr i nyskick och 1 500 kr), en Kinnarps Capella med nackstöd på Blocket (2 499 kr) och en RH Logic 400 för 500 kr med trasig höjdjustering. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
+ "footer": "Kvällskollen: datorns kontroll 19:45 hittade inga prisändringar och inget slutsålt. CDON kontrollerat i Chrome: Leap V2 8 563 kr, renoverad Leap V2 7 618 kr och Aeron 6 690 kr oförändrade, Ergoff Coreza 24/7 nu 9 955 kr. Cirkulärfabrikens Logic 400 med nackstöd och armstöd kostar 9 119 kr inkl. moms före frakt. Nya fynd i Kista på Blocket: RH Mereo 220 med nackstöd för 3 995 kr (som ny, servad – mer än 4 000 kr billigare än BBS) och HÅG H05 med nackstöd för 3 995 kr. Tradera har inget nytt som passar; en Kinnarps 9000 med nackstöd hann säljas. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -628,7 +628,7 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 9949,
+   "price": 9955,
    "note": "inkl. moms · ny, inte begagnad · fri frakt · leverans 9–14 dec · öppet köp till 7 jan",
    "back": "pad",
    "tall": true,
@@ -706,11 +706,11 @@
    "tier": "Mycket bra",
    "value": 3,
    "price": 7494,
-   "note": "5 995 exkl. moms · skick B · armstöd +1 595 kr · frakt från Göteborg ej angiven",
+   "note": "5 995 kr exkl. moms utan armstöd · med armstöd 7 295 exkl. (9 119 kr inkl.) · skick B · frakt från Göteborg ej angiven",
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Ny svankpump och nackstöd i läder enligt sidan i dag. Med armstöd blir det cirka 9 490 kr före frakt, så fråga Cirkulärfabriken om frakt till Stockholm.",
+   "why": "Ny svankpump och nackstöd i läder enligt sidan. Med armstöd 9 119 kr inkl. moms före frakt, så fråga Cirkulärfabriken om frakt till Stockholm.",
    "cond": "good",
    "condSrc": "text",
    "condNote": "skick B, minimalt slitage",
