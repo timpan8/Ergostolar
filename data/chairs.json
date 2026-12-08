@@ -1,12 +1,12 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 08.15",
- "footer": "Kvällskollen: datorns kontroll 17.40 blev försenad av låskrock men gick 18.45 – inga prisändringar och inget slutsålt. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr, Ergoff Coreza 24/7 9 955 kr). Nytt hos BBS: Kinnarps 8000 Plus, omklädd, 6 244 kr (nackstöd +1 244 kr). Bland fynden har tre Kinnarps med nackstöd i Stockholm tillkommit på Blocket för 2 000–2 500 kr – bäst är en 8000 Synchrone i Solna med klädsel i nyskick. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
+ "footer": "Morgonkollen: datorns kontroll 07:45 hittade inga prisändringar och inget slutsålt; Yllws Logic 400 med nackstöd (9 375 kr) är i lager igen. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr), Ergoff Coreza 24/7 kostar nu 9 949 kr. BBS nya kandidater (Logic 400, Logic 400 Elite, Extend 220, Capella X, Kinnarps 9000) är alla slutsålda. Nya fynd i Stockholm: två Kinnarps med nackstöd på Facebook (2 000 kr i nyskick och 1 500 kr), en Kinnarps Capella med nackstöd på Blocket (2 499 kr) och en RH Logic 400 för 500 kr med trasig höjdjustering. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
    "url": "https://factory.yllw.com/en/rh/kontorsstol-logic-400-hog-rygg-9",
    "store": "Yllw Factory",
-   "stock": "Slut",
+   "stock": "1 st",
    "state": "in",
    "tier": "Mycket bra",
    "value": 2,
@@ -16,7 +16,10 @@
    "tall": true,
    "neck": "yes",
    "why": "Ny i listan. Höjdjusterbart nackstöd ingår, men med frakt kan den hamna över 10 000 kr.",
-   "h24m": true
+   "h24m": true,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "Steelcase Leap V2, skick A",
@@ -599,7 +602,7 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 9955,
+   "price": 9949,
    "note": "inkl. moms · ny, inte begagnad · fri frakt · leverans 9–14 dec · öppet köp till 7 jan",
    "back": "pad",
    "tall": true,
