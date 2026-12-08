@@ -1,7 +1,52 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 08.15",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 15.00",
  "footer": "Morgonkollen: datorns kontroll 07:45 hittade inga prisändringar och inget slutsålt; Yllws Logic 400 med nackstöd (9 375 kr) är i lager igen. CDON är kontrollerat i Chrome och oförändrat (Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr), Ergoff Coreza 24/7 kostar nu 9 949 kr. BBS nya kandidater (Logic 400, Logic 400 Elite, Extend 220, Capella X, Kinnarps 9000) är alla slutsålda. Nya fynd i Stockholm: två Kinnarps med nackstöd på Facebook (2 000 kr i nyskick och 1 500 kr), en Kinnarps Capella med nackstöd på Blocket (2 499 kr) och en RH Logic 400 för 500 kr med trasig höjdjustering. Tradera har inget nytt som passar. Toppvalen är oförändrade.",
  "IN": [
+  {
+   "name": "HÅG Capisco 8106",
+   "url": "https://www.rekomo.se/produkt/sadelstol-capisco-8106-8428/",
+   "store": "Rekomo, Stockholm",
+   "stock": "1 i lager",
+   "state": "few",
+   "tier": "Specialfall",
+   "value": 3,
+   "price": 8750,
+   "note": "7 000 exkl. moms",
+   "back": "saddle",
+   "tall": false,
+   "neck": "no",
+   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande."
+  },
+  {
+   "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
+   "store": "Rekomo",
+   "stock": "10 i lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 4,
+   "price": 5563,
+   "note": "4 450 exkl. moms · skick 4/5",
+   "back": "pad",
+   "tall": false,
+   "neck": "yes",
+   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta."
+  },
+  {
+   "name": "Kinnarps Plus, omklädd, nackstöd",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-plus-omkladd-2186-35697-35205-31714/",
+   "store": "Rekomo",
+   "stock": "10 i lager",
+   "state": "in",
+   "tier": "Premium",
+   "value": 5,
+   "price": 8238,
+   "note": "6 590 exkl. moms · skick 5/5",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Kläs om vid beställning, cirka 4 veckors leverans. Bevaka, den passar dig mycket bra."
+  },
   {
    "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
    "url": "https://factory.yllw.com/en/rh/kontorsstol-logic-400-hog-rygg-9",
@@ -45,7 +90,7 @@
    "name": "Kinnarps 6000/8000, grå, hög rygg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11113/",
    "store": "Rekomo, Göteborg",
-   "stock": "1 i lager",
+   "stock": "2 i lager",
    "state": "few",
    "tier": "Bra",
    "value": 3,
@@ -76,25 +121,6 @@
    "cond": "new",
    "condSrc": "text",
    "condNote": "Rekomo: skick 5/5, kläs om efter beställning"
-  },
-  {
-   "name": "RH Mereo 220, hög rygg",
-   "url": "https://factory.yllw.com/en/kontorsstol-mereo-220-3",
-   "store": "Yllw Factory",
-   "stock": "1 tillgänglig",
-   "state": "few",
-   "tier": "Bra",
-   "value": 3,
-   "price": 5250,
-   "approx": true,
-   "note": "4 200 exkl. moms ×1,25 · sidan visar också 6 006 kr (ca ×1,43) · skick 4/5 · 3 års garanti · frakt ej angiven",
-   "back": "pad",
-   "tall": true,
-   "neck": "unk",
-   "why": "Ledig igen (1 tillgänglig, 0 reserverade). Renoverad Mereo 220 med hög rygg och 3 års garanti till lågt pris, men nackstöd, klädsel och frakt till Stockholm anges inte, så fråga Yllw (010-209 09 03).",
-   "cond": "good",
-   "condSrc": "text",
-   "condNote": "säljaren: skick 4/5, få bruksspår"
   },
   {
    "name": "RH Extend 220 med nackstöd, nya armstöd",
@@ -232,7 +258,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "288 i lager",
+   "stock": "264 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -435,7 +461,7 @@
    "name": "Steelcase Think",
    "url": "https://www.rekomo.se/produkt/kontorsstol-think-31034/",
    "store": "Rekomo",
-   "stock": "10 i lager",
+   "stock": "7 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -954,6 +980,25 @@
  ],
  "OUT": [
   {
+   "name": "RH Mereo 220, hög rygg",
+   "url": "https://factory.yllw.com/en/kontorsstol-mereo-220-3",
+   "store": "Yllw Factory",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Bra",
+   "value": 3,
+   "price": 5250,
+   "approx": true,
+   "note": "4 200 exkl. moms ×1,25 · sidan visar också 6 006 kr (ca ×1,43) · skick 4/5 · 3 års garanti · frakt ej angiven",
+   "back": "pad",
+   "tall": true,
+   "neck": "unk",
+   "why": "Ledig igen (1 tillgänglig, 0 reserverade). Renoverad Mereo 220 med hög rygg och 3 års garanti till lågt pris, men nackstöd, klädsel och frakt till Stockholm anges inte, så fråga Yllw (010-209 09 03).",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5, få bruksspår"
+  },
+  {
    "name": "Kinnarps 9000 med nackstöd, ljusblå",
    "url": "https://www.rekomo.se/produkt/kinnarps-kontorsstol-9000-2-30787/",
    "store": "Rekomo, Göteborg",
@@ -1108,21 +1153,6 @@
    "neck": "no",
    "why": "I lager igen sedan i går. Hög stoppad Logic 400 med nya armstöd, men Rekomos lista över vad som ingår tar inte upp nackstöd, och med ett köpt nackstöd hamnar den över 10 000 kr.",
    "h24m": true
-  },
-  {
-   "name": "HÅG Capisco 8106",
-   "url": "https://www.rekomo.se/produkt/sadelstol-capisco-8106-8428/",
-   "store": "Rekomo, Stockholm",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Specialfall",
-   "value": 3,
-   "price": 8750,
-   "note": "7 000 exkl. moms",
-   "back": "saddle",
-   "tall": false,
-   "neck": "no",
-   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande."
   },
   {
    "name": "RH Logic 400, blå, arm- och nackstöd",
@@ -1795,21 +1825,6 @@
    "h24m": true
   },
   {
-   "name": "Kinnarps Plus, omklädd, nackstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-plus-omkladd-2186-35697-35205-31714/",
-   "store": "Rekomo",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Premium",
-   "value": 5,
-   "price": 8238,
-   "note": "6 590 exkl. moms · skick 5/5",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Kläs om vid beställning, cirka 4 veckors leverans. Bevaka, den passar dig mycket bra."
-  },
-  {
    "name": "RH Extend med nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-gra-nackstod-11174/",
    "store": "Rekomo",
@@ -1899,21 +1914,6 @@
    "neck": "no",
    "why": "Listan över vad som ingår tar bara upp stol och armstöd, trots att specifikationen nämner nackstöd.",
    "h24m": true
-  },
-  {
-   "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
-   "store": "Rekomo",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Mycket bra",
-   "value": 4,
-   "price": 5563,
-   "note": "4 450 exkl. moms · skick 4/5",
-   "back": "pad",
-   "tall": false,
-   "neck": "yes",
-   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta."
   },
   {
    "name": "Kinnarps 6000/8000, arm- och nackstöd",
@@ -2047,5 +2047,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-08T07:15:02.208Z"
+ "autoChecked": "2026-12-08T14:00:02.516Z"
 }

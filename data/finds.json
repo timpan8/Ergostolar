@@ -1404,7 +1404,8 @@
   "photoUrl": "https://scontent.fbma5-1.fna.fbcdn.net/v/t39.84726-6/934640152_2369484070520003_1634438766619275252_n.jpg?stp=c0.94.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=_UX6wVCrqCQQ7kNvwG6AshX&_nc_oc=AdrzKTN6bmIIyomF9oBfYI83FvqSNCXGKwaY3XYW5FWGnOb5hvu7G8R4g5Hk5IOe1yQ&_nc_zt=14&_nc_ht=scontent.fbma5-1.fna&_nc_gid=Kl3-3e3wqM_LeZyZLWU9TQ&_nc_ss=7b3a8&oh=00_AQWxJ2b5ERNlrlGDAu-yimASNjHetzFl8R9YJGx4leKryw&oe=6B1D9164",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nyskick; foto utan synligt slitage"
+  "condNote": "säljaren: nyskick; foto utan synligt slitage",
+  "img": "bb73b53d6e79797e78a65cdb54638fe1"
  },
  "fbd8a4e6e": {
   "stock": "1 st",
@@ -1425,7 +1426,8 @@
   "photoUrl": "https://scontent.fbma6-1.fna.fbcdn.net/v/t39.84726-6/931634584_1511139290904518_2726979798497680366_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1zlx7lYBH1sQ7kNvwFHoqKd&_nc_oc=AdqD-ja0UodiJLi6iCMJdVA00hHBTuqDOXsfdQCcecGUKh6M6sawX-E5y6kBcNdQqp4&_nc_zt=14&_nc_ht=scontent.fbma6-1.fna&_nc_gid=Kl3-3e3wqM_LeZyZLWU9TQ&_nc_ss=7b3a8&oh=00_AQX8_RVP1v68EWaEXXg0pUHEgJ5bEUcndTpnA_n4gXN37w&oe=6B1D8721",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "foto: hel svart klädsel, små bruksspår"
+  "condNote": "foto: hel svart klädsel, små bruksspår",
+  "img": "bab35ead8299ff75263f84ce34c4abb2"
  },
  "f5988e3e9": {
   "stock": "1 st",
@@ -1445,7 +1447,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28841156/0fe86984-405f-4530-a51b-b338b2392fd8",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: bra skick, varsamt använd"
+  "condNote": "säljaren: bra skick, varsamt använd",
+  "img": "a3dbd58fa79836ebf039fac26fc0356d"
  },
  "fea817967": {
   "stock": "1 st",
@@ -1467,6 +1470,7 @@
   "cond": "worn",
   "condSrc": "text",
   "condNote": "säljaren: saknat vred, trasig höjdjustering",
-  "h24m": true
+  "h24m": true,
+  "img": "91942479931966aac8f8edfa17af36d3"
  }
 }
