@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 8 dec 2026, ca 19.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 9 dec 2026, ca 17.45",
  "footer": "Dagskollen 9 dec: datorn startades om i natt, så morgonens pris- och lagerkontroller 07:40 och 11:40 blev inte av – nästa körning är 17:40. CDON kollat i Chrome: Leap V2 8 563 kr, renoverad Leap V2 7 618 kr och Aeron 6 690 kr oförändrade, Ergoff Coreza 24/7 nu 9 969 kr. Nya fynd på Facebook i Stockholm: två Kinnarps 8000 med hög stoppad rygg och nackstöd för 1 700 kr styck (svart, nyskick, och grå, sänkt från 2 000), och den billiga Kinnarps utan nackstöd är sänkt till 250 kr. Tradera: en oanvänd BE-GE Sverigestolen 817 med nackstöd för 7 425 kr att hämta i Skärholmen; övriga nya Kinnarps där ska hämtas i Göteborg. Toppvalen är oförändrade.",
  "IN": [
   {
@@ -21,7 +21,7 @@
    "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
    "store": "Rekomo",
-   "stock": "10 i lager",
+   "stock": "9 i lager",
    "state": "in",
    "tier": "Mycket bra",
    "value": 4,
@@ -36,7 +36,7 @@
    "name": "Kinnarps Plus, omklädd, nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-plus-omkladd-2186-35697-35205-31714/",
    "store": "Rekomo",
-   "stock": "8 i lager",
+   "stock": "5 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -184,7 +184,7 @@
    "name": "HÅG H05, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-h05-5639/",
    "store": "Rekomo, Malmö",
-   "stock": "3 i lager",
+   "stock": "19 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -197,25 +197,6 @@
    "cond": "good",
    "condSrc": "båda",
    "condNote": "Rekomo 4/5, skavd lack på foten"
-  },
-  {
-   "name": "RH Logic 400 med nackstöd",
-   "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-logic-4",
-   "store": "BBS, Solna",
-   "stock": "1 i lager",
-   "state": "few",
-   "tier": "Mycket bra",
-   "value": 5,
-   "price": 3119,
-   "note": "nypris 20 000 · förut 6 244 · blåmönstrat tyg · 6 mån garanti · leverans i hela Sverige, pris ej angivet",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Nu 3 119 kr även på produktsidan (förut 6 244). Logic 400 (Logic 4) med luftsvank och nackstöd, 1 styck enligt märkessidan. Produktsidan saknar köpknapp, så ring BBS och beställ.",
-   "cond": "worn",
-   "condSrc": "foto",
-   "condNote": "noppig, blekt klädsel på sits och rygg",
-   "h24m": true
   },
   {
    "name": "RH Logic 400 med nackstöd, mörkgrå",
@@ -258,7 +239,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "264 i lager",
+   "stock": "260 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -387,7 +368,7 @@
    "name": "Herman Miller Sayl",
    "url": "https://www.rekomo.se/produkt/kontorsstol-sayl-8825-svart/",
    "store": "Rekomo",
-   "stock": "148 i lager",
+   "stock": "141 i lager",
    "state": "in",
    "tier": "Mycket bra",
    "value": 4,
@@ -461,7 +442,7 @@
    "name": "Steelcase Think",
    "url": "https://www.rekomo.se/produkt/kontorsstol-think-31034/",
    "store": "Rekomo",
-   "stock": "7 i lager",
+   "stock": "6 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -979,6 +960,25 @@
   }
  ],
  "OUT": [
+  {
+   "name": "RH Logic 400 med nackstöd",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-logic-4",
+   "store": "BBS, Solna",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Mycket bra",
+   "value": 5,
+   "price": 3119,
+   "note": "nypris 20 000 · förut 6 244 · blåmönstrat tyg · 6 mån garanti · leverans i hela Sverige, pris ej angivet",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Nu 3 119 kr även på produktsidan (förut 6 244). Logic 400 (Logic 4) med luftsvank och nackstöd, 1 styck enligt märkessidan. Produktsidan saknar köpknapp, så ring BBS och beställ.",
+   "cond": "worn",
+   "condSrc": "foto",
+   "condNote": "noppig, blekt klädsel på sits och rygg",
+   "h24m": true
+  },
   {
    "name": "RH Mereo 220, hög rygg",
    "url": "https://factory.yllw.com/en/kontorsstol-mereo-220-3",
@@ -2047,5 +2047,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-08T18:45:02.618Z"
+ "autoChecked": "2026-12-09T16:45:02.519Z"
 }

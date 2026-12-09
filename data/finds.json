@@ -1493,7 +1493,8 @@
   "cond": "new",
   "condSrc": "text",
   "condNote": "säljaren: mycket bra skick – som ny",
-  "h24m": false
+  "h24m": false,
+  "img": "81e48ba0a85a2efad512bcaa7bca9fd6"
  },
  "fd43d12a6": {
   "name": "HÅG H05 med nackstöd, servad",
@@ -1513,7 +1514,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28858942/fa869c92-f62c-44c9-8bbe-18200002022e",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: mycket bra skick – som ny"
+  "condNote": "säljaren: mycket bra skick – som ny",
+  "img": "1407d7bace03bb7cb701559321aee73f"
  },
  "f32fd7e8d": {
   "name": "Kinnarps 8000-serien med nackstöd, svart, nyskick",
@@ -1534,7 +1536,8 @@
   "photoUrl": "https://scontent.fbma5-1.fna.fbcdn.net/v/t39.84726-6/937259417_2262759441788001_3719843681393885881_n.jpg?stp=c0.94.261.261a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Ak4tEpqWHNkQ7kNvwFGO_Fj&_nc_oc=AdpyrX5fAgDwri5XuMgojytOEmrueZ8EEbjp5v3gCjmisyrPg1Z1gCAz34JD4XYLwA8&_nc_zt=14&_nc_ht=scontent.fbma5-1.fna&_nc_gid=odE52o9Rb5ptI-wMAwU4bw&_nc_ss=7b3a8&oh=00_AQUw9MS6Knmf8x2JPBi2PiJ2Y6LL3Octm7Tnl6R95NWSgw&oe=6B1F1B55",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nyskick; foto utan synligt slitage"
+  "condNote": "säljaren: nyskick; foto utan synligt slitage",
+  "img": "0c1b5f0948e372b997a610e772136138"
  },
  "f12913331": {
   "name": "Kinnarps 8000-serien med nackstöd, grå, nyskick",
@@ -1555,7 +1558,8 @@
   "photoUrl": "https://scontent.fbma6-1.fna.fbcdn.net/v/t39.84726-6/916244172_1676916887391388_3781493807577313374_n.jpg?stp=c0.65.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=dd3Sr0sjePsQ7kNvwFFGdMG&_nc_oc=AdodNRZWE6LZQlAIoUzxNH6G39HjLIxCLce9kJNKchlvS6vll-j84prjfeS1l2jZTXk&_nc_zt=14&_nc_ht=scontent.fbma6-1.fna&_nc_gid=odE52o9Rb5ptI-wMAwU4bw&_nc_ss=7b3a8&oh=00_AQUFQ9Lw-3uTfGm6REeiOVMDD--QVbVK7I_kYVGAG1IRIw&oe=6B1F16AC",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nyskick; foto utan synligt slitage"
+  "condNote": "säljaren: nyskick; foto utan synligt slitage",
+  "img": "21709c43a0550c59a0230792803e40bb"
  },
  "fbc2886a0": {
   "name": "BE-GE Sverigestolen 817 med nackstöd, blå (oanvänd)",
@@ -1576,6 +1580,7 @@
   "photoUrl": "https://img.tradera.net/images/498/668565498_9d5e7913-c3c3-4f8b-a9c4-7c5f0bde0d6a.jpg",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: oanvänd, helt ny"
+  "condNote": "säljaren: oanvänd, helt ny",
+  "img": "68bc342e3c8956ed9164b1d3c8ea2dab"
  }
 }
