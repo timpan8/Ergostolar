@@ -1604,5 +1604,27 @@
   "condSrc": "båda",
   "condNote": "trasig klädsel på båda armstöden",
   "img": "2300b666641782fd9d68eacff3238b5d"
+ },
+ "f39b96661": {
+  "name": "KAB Seating Executive 24/7, svart läder, nackstöd",
+  "url": "https://www.blocket.se/recommerce/forsale/item/28888234",
+  "store": "Blocket, privat, Solna (Huvudsta)",
+  "stock": "1 st",
+  "state": "in",
+  "tier": "Mycket bra",
+  "value": 5,
+  "price": 4000,
+  "note": "Endast hämtning i Solna/Huvudsta, tung stol · säljaren: bra skick, varsamt använd",
+  "back": "pad",
+  "tall": true,
+  "neck": "yes",
+  "neckNote": "justerbart nackstöd monterat (syns på foto)",
+  "why": "Kraftig 24/7-stol i läder med hög stoppad rygg, nackstöd och svankstöd – nypris från ca 23 000 kr, här 4 000 kr nära stan.",
+  "checked": "2026-12-10",
+  "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28888234/0add168e-f1d6-4e44-ac04-f45d697a49ea",
+  "cond": "good",
+  "condSrc": "båda",
+  "condNote": "säljaren: bra skick; lätt veckat läder på fotot",
+  "h24": true
  }
 }
