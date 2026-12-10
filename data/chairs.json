@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 10 dec 2026, ca 07.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 10 dec 2026, ca 12.45",
  "footer": "Morgonkollen 10 dec: nytt fynd på Blocket – KAB Seating Executive i svart läder, byggd för 24/7-bruk, med hög stoppad rygg, nackstöd och svankstöd för 4 000 kr (hämtas i Solna/Huvudsta, säljaren: bra skick). Datorn hittade inga pris- eller lagerändringar i butikerna. CDON kollat i Chrome: Leap V2 8 563 kr, renoverad Leap V2 7 618 kr, Aeron 6 690 kr och Ergoff Coreza 24/7 9 969 kr oförändrade; Cirkulärfabrikens Logic 400 oförändrad. Övriga nya Blocket- och Tradera-annonser passade inte (utan nackstöd, sadelsits eller bara hämtning i Trosa/Göteborg). Toppvalen är oförändrade.",
  "IN": [
   {
@@ -21,7 +21,7 @@
    "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
    "store": "Rekomo",
-   "stock": "9 i lager",
+   "stock": "8 i lager",
    "state": "in",
    "tier": "Mycket bra",
    "value": 4,
@@ -36,8 +36,8 @@
    "name": "Kinnarps Plus, omklädd, nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-plus-omkladd-2186-35697-35205-31714/",
    "store": "Rekomo",
-   "stock": "5 i lager",
-   "state": "in",
+   "stock": "2 i lager",
+   "state": "few",
    "tier": "Premium",
    "value": 5,
    "price": 8238,
@@ -239,7 +239,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "259 i lager",
+   "stock": "280 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -2047,5 +2047,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-10T06:45:02.158Z"
+ "autoChecked": "2026-12-10T11:45:03.544Z"
 }
