@@ -1648,7 +1648,8 @@
   "newPrice": 14500,
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: som ny, fri från slitage"
+  "condNote": "säljaren: som ny, fri från slitage",
+  "img": "c5f69a2d2491a315343d9e781a5d3697"
  },
  "f1a835a2e": {
   "name": "Kinnarps 9000 ComfortControl med nackstöd, grå",
@@ -1669,6 +1670,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28863584/953b892b-233d-46fe-85b2-8cbadf89c50b",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: bra skick, varsamt använd"
+  "condNote": "säljaren: bra skick, varsamt använd",
+  "img": "815a9fc1361c49197fc3543d05b405cd"
  }
 }
