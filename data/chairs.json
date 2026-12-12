@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 12 dec 2026, ca 13.15",
- "footer": "Morgonkollen 12 dec: tre nya stolar hos BBS i Solna som datorns sökning inte fångat – Be-Ge Sverigestolen 814 med nackstöd (3 744 kr, ett exemplar), Savo S3 med nackstöd (4 744 kr) och Lanab 6340 med nackstöd och svankpump (4 994 kr). Datorns morgonhämtning 07.40 kördes inte (låst jobb), så toppvalen och CDON-stolarna kollades för hand: alla finns kvar till oförändrat pris, Ergoff Coreza 24/7 ligger kvar på 10 001 kr. BBS övriga RH- och Kinnarps-sidor är fortfarande slut i lager, liksom Be-Ge 300 24H (9 994 kr). Inga nya passande annonser på Tradera eller Marketplace; en Sverigestolen 814 och en Steelcase Gesture på Blocket hämtas bara i Jönköping respektive Göteborg. Toppvalen är oförändrade.",
+ "footer": "Kvällskollen 12 dec: fyra nya stolar med nackstöd hos BBS i Solna – HÅG H05 i blått tyg (2 750 kr, nu billigaste stolen med nackstöd i listan), Savo S3 i rött tyg (4 744 kr), Höganäs +382 (4 994 kr) och Höganäs +381 (6 244 kr). Ergoff Coreza 24/7 på CDON kostar 10 000 kr (10 001 kr i går). Datorns hämtning 17.40 kördes inte (låst jobb), så butiksstolarna, toppvalen och CDON kollades för hand: allt finns kvar till oförändrat pris. Två nya fynd på Blocket: Kinnarps 9000 ComfortControl med nackstöd för 2 750 kr (Trosa, kan skickas) och den lila Kinnarps-stolen i Stockholm city som lagts ut på nytt för 1 600 kr (tidigare 2 000 kr). Inget nytt som passar på Tradera eller Marketplace. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -15,7 +15,10 @@
    "back": "saddle",
    "tall": false,
    "neck": "no",
-   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande."
+   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande.",
+   "cond": "unk",
+   "condSrc": "foto",
+   "condNote": "studiobild utan detaljer, skick ej angivet"
   },
   {
    "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
@@ -30,7 +33,10 @@
    "back": "pad",
    "tall": false,
    "neck": "yes",
-   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta."
+   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta.",
+   "cond": "unk",
+   "condSrc": "foto",
+   "condNote": "studiobild utan detaljer, skick ej angivet"
   },
   {
    "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
@@ -594,13 +600,13 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 10001,
-   "note": "inkl. moms · ny, inte begagnad · fri frakt · höjd från 9 969 kr den 11 dec",
+   "price": 10000,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 000 kr sedan 12 dec (10 001 kr dagen innan)",
    "back": "pad",
    "tall": true,
    "neck": "yes",
    "neckNote": "monterat enligt produktbilden",
-   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd. Priset har höjts till 10 001 kr och ligger nu strax över 10 000 kr, men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
+   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 000 kr med fri frakt – precis på budgetgränsen och inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
    "h24": true,
    "cond": "new",
    "condSrc": "text",
@@ -664,6 +670,83 @@
    "cond": "good",
    "condSrc": "text",
    "condNote": "butiken: gott skick, normalt bruksslitage"
+  },
+  {
+   "name": "HÅG H05 med nackstöd, blått tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnade-kontorsstolar-hag-h05-nackstod-blatt-tyg",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "neck": "yes",
+   "neckNote": "monterat",
+   "tier": "Mycket bra",
+   "value": 5,
+   "price": 2750,
+   "tall": true,
+   "why": "Ny i listan. HÅG H05 med stoppad rygg, nackstöd och armstöd för 2 750 kr – billigaste stolen med nackstöd i listan och mindre än hälften av Rekomos H05 med nackstöd (6 188 kr). Butiken beskriver inte skicket närmare.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: helt tyg, inget tydligt slitage"
+  },
+  {
+   "name": "Savo S3 med nackstöd, rött tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-savo-s3-nackstod-rod",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "neck": "yes",
+   "neckNote": "monterat",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4744,
+   "tall": true,
+   "newPrice": 13750,
+   "why": "Ny i listan. Samma Savo S3 som den svarta hos BBS, här i vinrött tyg: hög stoppad rygg, nackstöd i tyg och armstöd för 4 744 kr.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: rent tyg, inget synligt slitage"
+  },
+  {
+   "name": "Höganäs +382 med nackstöd, gråblått tyg",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-hoganas-382",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "neck": "yes",
+   "neckNote": "monterat",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4994,
+   "tall": true,
+   "why": "Ny i listan. Svensk Höganäs +382 med hög stoppad rygg, nackstöd i konstläder och justerbara armstöd för 4 994 kr. Mindre känd modell än RH och Kinnarps; butiken anger varken mått eller skick.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: helt tyg, inget synligt slitage"
+  },
+  {
+   "name": "Höganäs +381 med nackstöd, svart tyg",
+   "url": "https://bbsmobler.se/sv/products/hoganas-381-kontorsstol",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "neck": "yes",
+   "neckNote": "monterat",
+   "tier": "Bra",
+   "value": 3,
+   "price": 6244,
+   "tall": true,
+   "why": "Ny i listan. Höganäs +381 med hög stoppad rygg, nackstöd i konstläder och armstöd för 6 244 kr – 1 250 kr dyrare än systermodellen +382 hos samma butik. Butiken anger varken mått eller skick.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: helt tyg, inget synligt slitage"
   }
  ],
  "UNV": [
@@ -2095,7 +2178,7 @@
    "label": "Mest stol för pengarna",
    "name": "RH Extend 220 med nackstöd, nya armstöd",
    "store": "BBS",
-   "text": "RH Extend 220 med hög stoppad rygg, nackstöd som ingår och helt nya armstöd för 4 994 kr hos BBS – tusentals kronor billigare än Rekomos Extend 220 (8 625 kr). Ännu billigare alternativ hos samma butik: Be-Ge Sverigestolen 814 med nackstöd för 3 744 kr (ett exemplar, äldre modell).",
+   "text": "RH Extend 220 med hög stoppad rygg, nackstöd som ingår och helt nya armstöd för 4 994 kr hos BBS – tusentals kronor billigare än Rekomos Extend 220 (8 625 kr). Ännu billigare alternativ med nackstöd hos samma butik: HÅG H05 för 2 750 kr och Be-Ge Sverigestolen 814 för 3 744 kr (ett exemplar, äldre modell).",
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   },
   {
