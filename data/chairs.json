@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 11 dec 2026, ca 21.15",
- "footer": "Kvällskollen 11 dec: Rekomos Kinnarps Plus, omklädd med nackstöd (8 238 kr) är slutsåld. Ergoff Coreza 24/7 på CDON har höjts från 9 969 till 10 001 kr och ligger nu i gruppen 24/7-stolar strax över budget. Övriga CDON-stolar, Lomax 24/7 Camira (6 749 kr) och Cirkulärfabrikens Logic 400 (7 494 kr) är oförändrade, och de tre toppvalen finns kvar i lager (AKIAB 2 st, BBS båda). BBS 20 nylistade RH- och Kinnarps-sidor är alla slut i lager utom de tre som redan finns i listan. Nytt fynd på Blocket: RH Extend 220 med nackstöd, servad och omklädd, 4 995 kr med leverans från Kista. Toppvalen är oförändrade.",
+ "footer": "Morgonkollen 12 dec: tre nya stolar hos BBS i Solna som datorns sökning inte fångat – Be-Ge Sverigestolen 814 med nackstöd (3 744 kr, ett exemplar), Savo S3 med nackstöd (4 744 kr) och Lanab 6340 med nackstöd och svankpump (4 994 kr). Datorns morgonhämtning 07.40 kördes inte (låst jobb), så toppvalen och CDON-stolarna kollades för hand: alla finns kvar till oförändrat pris, Ergoff Coreza 24/7 ligger kvar på 10 001 kr. BBS övriga RH- och Kinnarps-sidor är fortfarande slut i lager, liksom Be-Ge 300 24H (9 994 kr). Inga nya passande annonser på Tradera eller Marketplace; en Sverigestolen 814 och en Steelcase Gesture på Blocket hämtas bara i Jönköping respektive Göteborg. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -605,6 +605,65 @@
    "cond": "new",
    "condSrc": "text",
    "condNote": "ny stol"
+  },
+  {
+   "name": "Be-Ge Sverigestolen 814 med nackstöd, blå",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-sverigestolen-814",
+   "store": "BBS, Solna",
+   "stock": "1 i lager",
+   "state": "few",
+   "tier": "Mycket bra",
+   "value": 5,
+   "price": 3744,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan. Svensktillverkad Be-Ge Sverigestolen 814 med hög, tjockt stoppad rygg, nackstöd och armstöd för 3 744 kr – billigaste stolen med nackstöd i listan. Kraftig stol byggd för långa pass; att just 814 är 24-timmarsklassad har inte gått att belägga (Be-Ge:s 24h-modeller heter 300 och 852). Bara ett exemplar.",
+   "newPrice": 12500,
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: helt tyg, lätt bruksspår på armstöd"
+  },
+  {
+   "name": "Savo S3 med nackstöd, svart tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-savo-s3-nackstod-svart",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4744,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan. Savo S3 med hög stoppad rygg, nackstöd i tyg och armstöd för 4 744 kr – drygt 2 000 kr billigare än samma modell hos Rekomo i Göteborg, och med leverans från Solna.",
+   "newPrice": 13750,
+   "cond": "unk",
+   "condSrc": "text",
+   "condNote": "butiken anger inget skick, foto ej granskat"
+  },
+  {
+   "name": "Lanab 6340 med nackstöd och svankpump, svart tyg",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-lanab-6340-svart-tyg-nackstod-armstod-svankstodspump",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 3,
+   "price": 4994,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan. Svensk Lanab 6340 med stoppad rygg, tygklätt nackstöd, armstöd och svankstödspump för 4 994 kr. Mindre känd modell än RH och Kinnarps; rygghöjden är inte angiven.",
+   "newPrice": 13750,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "butiken: gott skick, normalt bruksslitage"
   }
  ],
  "UNV": [
@@ -2036,7 +2095,7 @@
    "label": "Mest stol för pengarna",
    "name": "RH Extend 220 med nackstöd, nya armstöd",
    "store": "BBS",
-   "text": "RH Extend 220 med hög stoppad rygg, nackstöd som ingår och helt nya armstöd för 4 994 kr – nyinkommen hos BBS och tusentals kronor billigare än Rekomos Extend 220 (8 625 kr). Ersätter Kinnarps 6000/8000 hos BBS, som kräver köpt nackstöd för totalt cirka 6 860 kr.",
+   "text": "RH Extend 220 med hög stoppad rygg, nackstöd som ingår och helt nya armstöd för 4 994 kr hos BBS – tusentals kronor billigare än Rekomos Extend 220 (8 625 kr). Ännu billigare alternativ hos samma butik: Be-Ge Sverigestolen 814 med nackstöd för 3 744 kr (ett exemplar, äldre modell).",
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   },
   {
