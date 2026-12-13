@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 13 dec 2026, ca 08.45",
- "footer": "Kvällskollen 12 dec: fyra nya stolar med nackstöd hos BBS i Solna – HÅG H05 i blått tyg (2 750 kr, nu billigaste stolen med nackstöd i listan), Savo S3 i rött tyg (4 744 kr), Höganäs +382 (4 994 kr) och Höganäs +381 (6 244 kr). Ergoff Coreza 24/7 på CDON kostar 10 000 kr (10 001 kr i går). Datorns hämtning 17.40 kördes inte (låst jobb), så butiksstolarna, toppvalen och CDON kollades för hand: allt finns kvar till oförändrat pris. Två nya fynd på Blocket: Kinnarps 9000 ComfortControl med nackstöd för 2 750 kr (Trosa, kan skickas) och den lila Kinnarps-stolen i Stockholm city som lagts ut på nytt för 1 600 kr (tidigare 2 000 kr). Inget nytt som passar på Tradera eller Marketplace. Toppvalen är oförändrade.",
+ "footer": "Morgonkollen 13 dec: tre nya stolar med nackstöd hos BBS i Solna – Ullman Q-Lite med extra hög rygg och nackkudde (2 494 kr, nu billigaste stolen med hög rygg och nackstöd i listan), Savo Soul i grått tyg (3 744 kr, medelhög rygg) och Lanab Höganäs 280 (4 994 kr). Inga prisändringar och inget har tagit slut: datorns kontroll 08.45 läste 118 av 125 sidor, och CDON, Lomax, Cirkulärfabriken och toppvalen kollades för hand – allt finns kvar till oförändrat pris. Nytt fynd på Blocket: två Kinnarps (8000 och 9000) med nackstöd i Enskededalen för 2 500 kr styck. Inget nytt som passar på Tradera eller Marketplace. Toppvalen är oförändrade.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -747,6 +747,63 @@
    "cond": "good",
    "condSrc": "foto",
    "condNote": "foto: helt tyg, inget synligt slitage"
+  },
+  {
+   "name": "Ullman Q-Lite med nackkudde, mörkgrått tyg",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-ullman-q-lite-morkgra-nack-kudde-tyg",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "back": "pad",
+   "neck": "yes",
+   "cond": "good",
+   "condSrc": "foto",
+   "tier": "Bra",
+   "value": 5,
+   "price": 2494,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna · BBS anger nypris 10 000 kr",
+   "tall": true,
+   "neckNote": "nackkudde i tyg på den extra höga ryggen",
+   "why": "Ny i listan 13 dec. Svensk ergonomistol med extra hög stoppad rygg, nackkudde och armstöd i mörkgrått mockaliknande tyg för 2 494 kr – billigaste stolen med hög rygg och nackstöd i listan.",
+   "condNote": "BBS-foto utan synligt slitage, testad och rengjord"
+  },
+  {
+   "name": "Savo Soul med nackstöd, grått tyg",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-savo-soul-med-nackstod-gra",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "back": "pad",
+   "neck": "yes",
+   "cond": "good",
+   "condSrc": "foto",
+   "tier": "Bra",
+   "value": 4,
+   "price": 3744,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna · BBS: medelhög rygg",
+   "tall": false,
+   "neckNote": "nackstöd i tyg monterat",
+   "why": "Ny i listan 13 dec. Savo Soul med stoppad tygklädd rygg, nackstöd och armstöd för 3 744 kr. Ryggen är medelhög enligt BBS, men nackstödet ger stöd hela vägen upp.",
+   "condNote": "BBS-foto utan synligt slitage, testad och rengjord"
+  },
+  {
+   "name": "Lanab Höganäs 280 med nackstöd, grått tyg",
+   "url": "https://bbsmobler.se/sv/products/lanab-hoganas-280-kontorsstol",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "back": "pad",
+   "neck": "yes",
+   "cond": "good",
+   "condSrc": "foto",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4994,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna · BBS anger nypris 13 125 kr",
+   "tall": true,
+   "neckNote": "nackstöd i svart tyg eller skinn",
+   "why": "Ny i listan 13 dec. Svensk Lanab Höganäs 280 med hög stoppad rygg i grått tyg, nackstöd och justerbara armstöd för 4 994 kr.",
+   "condNote": "BBS-foto utan synligt slitage, testad och rengjord"
   }
  ],
  "UNV": [

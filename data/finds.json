@@ -1672,5 +1672,26 @@
   "condSrc": "båda",
   "condNote": "säljaren: bra skick, varsamt använd",
   "img": "815a9fc1361c49197fc3543d05b405cd"
+ },
+ "fee790145": {
+  "name": "Kinnarps 8000 och 9000 med nackstöd, svart (2 st)",
+  "url": "https://www.blocket.se/recommerce/forsale/item/28955169",
+  "store": "Blocket, Enskededalen",
+  "stock": "2 st",
+  "state": "in",
+  "tier": "Mycket bra",
+  "value": 4,
+  "price": 2500,
+  "note": "2 500 kr styck · hämtas i Enskededalen (Stockholm) · samma annons finns på Marketplace · frakt anges inte",
+  "back": "pad",
+  "tall": true,
+  "neck": "yes",
+  "neckNote": "nackstöd i skinn på bilden",
+  "why": "Två svarta Kinnarps (modell 8000 och 9000) med hög stoppad rygg, nackstöd och justerbara armstöd i Stockholm för 2 500 kr styck. Säljaren: fint skick.",
+  "checked": "2026-12-13",
+  "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28955169/adbdc53f-ad24-416d-9471-62241bbc5d0c",
+  "cond": "good",
+  "condSrc": "båda",
+  "condNote": "säljaren: fint skick, inget slitage på fotot"
  }
 }
