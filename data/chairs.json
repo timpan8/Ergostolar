@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 14 dec 2026, ca 10.30",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 14 dec 2026, ca 11.15",
  "footer": "Morgonkollen 14 dec: inga nya stolar som passar. Datorns morgonkontroll 07.40 hoppades över (låskrock med inkorgsjobbet), så toppvalen och sidorna datorn inte kan läsa kollades för hand: BBS Logic 400 Elite 24/7, Extend 220 och Mereo 220, AKIAB:s Logic 400 (2 i lager), Cirkulärfabriken och de fyra CDON-stolarna finns kvar till oförändrade priser. Lomax webbutik visar serverfel på hela sajten, så Lomax 24/7 Camira ligger kvar som ej verifierad. På Tradera fanns en Sverigestolen 814 (24-timmarsstol, 3 500 kr) och en Kinnarps 9000 med nackstöd (4 000 kr), men båda hämtas utanför Stockholm (Jönköping resp. Göteborg). Toppvalen är oförändrade.",
  "IN": [
   {
@@ -16,24 +16,6 @@
    "tall": false,
    "neck": "no",
    "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande.",
-   "cond": "unk",
-   "condSrc": "foto",
-   "condNote": "studiobild utan detaljer, skick ej angivet"
-  },
-  {
-   "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
-   "store": "Rekomo",
-   "stock": "1 i lager",
-   "state": "few",
-   "tier": "Mycket bra",
-   "value": 4,
-   "price": 5563,
-   "note": "4 450 exkl. moms · skick 4/5",
-   "back": "pad",
-   "tall": false,
-   "neck": "yes",
-   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta.",
    "cond": "unk",
    "condSrc": "foto",
    "condNote": "studiobild utan detaljer, skick ej angivet"
@@ -1145,6 +1127,24 @@
  ],
  "OUT": [
   {
+   "name": "Kinnarps 6000/8000, låg rygg, nackstöd",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-6000-8000-11115-35205-3309/",
+   "store": "Rekomo",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Mycket bra",
+   "value": 4,
+   "price": 5563,
+   "note": "4 450 exkl. moms · skick 4/5",
+   "back": "pad",
+   "tall": false,
+   "neck": "yes",
+   "why": "Justerbart nackstöd och armstöd. Bevaka, den dyker upp ofta.",
+   "cond": "unk",
+   "condSrc": "foto",
+   "condNote": "studiobild utan detaljer, skick ej angivet"
+  },
+  {
    "name": "Kinnarps Plus, omklädd, nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-plus-omkladd-2186-35697-35205-31714/",
    "store": "Rekomo",
@@ -2246,5 +2246,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-14T09:30:03.845Z"
+ "autoChecked": "2026-12-14T10:15:02.333Z"
 }
