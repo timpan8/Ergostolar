@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 15 dec 2026, ca 08.45",
- "footer": "Kvällskollen 14 dec: inga nya stolar som passar. Savo S3 med nackstöd hos Rekomo Göteborg har sålt slut och flyttats till Slutsålt. Toppvalen finns kvar till oförändrade priser (AKIAB Logic 400 2 i lager, BBS Extend 220 och Logic 400 Elite 24/7 i lager), liksom de fyra CDON-stolarna. Lomax webbutik fungerar igen: 24/7 Camira kostar 6 749 kr inkl. moms med 9 i lager. På Tradera och Blocket dök en Steelcase Gesture med nackstöd upp (7 000 kr), men den hämtas bara i Göteborg; en RH Logic 4 i Norsborg saknar nackstöd. Toppvalen är oförändrade.",
+ "footer": "Morgonkollen 15 dec: inga butikspriser har ändrats och de tre toppvalen är kvar i lager. En servad RH Logic 400 med nackstöd och armstöd på Blocket i Kista har sänkts från 7 500 till 4 995 kr, med leverans inräknad enligt annonsen. Nytt på Facebook Marketplace är en Kinnarps med nackstöd i Viby för 995 kr och en utan nackstöd i Arninge för 800 kr. Steelcase Leap V2 hos Offeco är tillbaka i lager. Fynd som sålts eller tagits bort på Blocket och Facebook har flyttats till Slutsålt. De fyra CDON-stolarna är kvar till samma priser, och på Tradera finns inget nytt som passar.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -43,7 +43,7 @@
    "name": "Steelcase Leap V2, skick A",
    "url": "https://offeco.nl/sv/steelcase-leap-v2-svart-s-04.1/",
    "store": "Offeco, Nederländerna",
-   "stock": "Borttagen",
+   "stock": "I lager",
    "state": "in",
    "tier": "Premium",
    "value": 4,
@@ -54,7 +54,7 @@
    "tall": true,
    "neck": "opt",
    "neckNote": "+ca 2 460 kr (223,85 €)",
-   "why": "Produktsidan är borttagen hos Offeco (404) sedan 1 dec.",
+   "why": "Produktsidan hos Offeco är tillbaka och visar i lager. Toppergonomi, men nackstöd kostar extra och frakten till Sverige är inte angiven.",
    "cond": "new",
    "condSrc": "text",
    "condNote": "Offeco: skick A, renoverad"
@@ -2228,7 +2228,7 @@
    "label": "Bäst för dig",
    "name": "RH Logic 400 med nackstöd, mörkgrå",
    "store": "AKIAB",
-   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – nu billigaste Logic 400 med nackstöd i listan sedan BBS exemplar för 3 119 kr sålts. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Alternativ: Logic 400 hos Rekomos Stockholmsbutik för 6 188 kr.",
+   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – billigaste butiksexemplaret med nackstöd i listan. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Billigare alternativ från Blocket: servad Logic 400 med nackstöd och armstöd i Kista, sänkt till 4 995 kr med leverans inräknad (se Ej verifierade).",
    "where": "AKIAB, Järfälla · få i lager · hämtning i Järfälla"
   },
   {
