@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 15 dec 2026, ca 20.45",
- "footer": "Morgonkollen 15 dec: inga butikspriser har ändrats och de tre toppvalen är kvar i lager. En servad RH Logic 400 med nackstöd och armstöd på Blocket i Kista har sänkts från 7 500 till 4 995 kr, med leverans inräknad enligt annonsen. Nytt på Facebook Marketplace är en Kinnarps med nackstöd i Viby för 995 kr och en utan nackstöd i Arninge för 800 kr. Steelcase Leap V2 hos Offeco är tillbaka i lager. Fynd som sålts eller tagits bort på Blocket och Facebook har flyttats till Slutsålt. De fyra CDON-stolarna är kvar till samma priser, och på Tradera finns inget nytt som passar.",
+ "footer": "Kvällskollen 15 dec: de tre toppvalen är kvar i lager till samma pris. Nytt på Blocket är en svart Kinnarps med hög rygg, nackstöd och armstöd i Hornstull för 2 900 kr, och en begagnad Malmstolen med nackstöd i Österhaninge för 1 500 kr har lagts till. Savo XO med nackstöd i blått tyg hos Rekomo är slutsåld. Tre Kinnarps på Facebook är borta, bland dem den i Viby för 995 kr. Lomax 24/7-stol har höjts från 6 749 till 6 874 kr och Ergoff Coreza 24/7 på CDON från 9 984 till 10 040 kr. På Tradera finns inget nytt som går att hämta i Stockholm.",
  "IN": [
   {
    "name": "HÅG Capisco 8106",
@@ -564,13 +564,13 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 9984,
-   "note": "inkl. moms · ny, inte begagnad · fri frakt · 9 984 kr 13 dec kväll (10 000 kr sedan 12 dec)",
+   "price": 10040,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 040 kr 15 dec kväll (9 984 kr på morgonen)",
    "back": "pad",
    "tall": true,
    "neck": "yes",
    "neckNote": "monterat enligt produktbilden",
-   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 9 984 kr med fri frakt – precis på budgetgränsen och inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
+   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 040 kr med fri frakt – strax över budgeten men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
    "h24": true,
    "cond": "new",
    "condSrc": "text",
@@ -768,28 +768,29 @@
    "neckNote": "nackstöd i svart tyg eller skinn",
    "why": "Ny i listan 13 dec. Svensk Lanab Höganäs 280 med hög stoppad rygg i grått tyg, nackstöd och justerbara armstöd för 4 994 kr.",
    "condNote": "BBS-foto utan synligt slitage, testad och rengjord"
-  }
- ],
- "UNV": [
+  },
   {
    "name": "Lomax Kontorsstol 24/7 Camira (ny)",
    "url": "https://www.lomax.se/mobler/stolar-och-golvskydd/kontorsstolar/kontorsstol-247-camira-svart-80028570/",
    "store": "Lomax, webbutik",
    "stock": "9 i lager",
-   "state": "unv",
+   "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 6749,
-   "note": "inkl. moms (5 399 exkl.) · ny, inte begagnad · fri frakt över 999 exkl. · leverans 1–3 dagar · ingen formell 24/7-klassning angiven",
+   "price": 6874,
+   "note": "inkl. moms (5 499 exkl.) · ny, inte begagnad · fri frakt enligt sidan · leverans 1–3 vardagar · höjt från 6 749 kr",
    "back": "pad",
-   "tall": false,
+   "tall": true,
    "neck": "yes",
-   "why": "Ny i listan. Ny tygklädd stol som Lomax säger är gjord för bruk dygnet runt, med justerbart nackstöd. Ryggens höjd, sittdjup och garanti anges inte.",
+   "why": "Ny tygklädd stol som Lomax säljer för 24-timmarsbruk, med hög rygg (enligt produktbilden), justerbart nackstöd och armstöd och godkänd för 150 kg. Sitthöjd 50,5–59,5 cm är högt – kolla att det passar ditt skrivbord. Garanti framgår inte.",
    "h24": true,
    "cond": "new",
    "condSrc": "text",
-   "condNote": "ny stol"
-  },
+   "condNote": "ny stol",
+   "neckNote": "justerbart nackstöd ingår"
+  }
+ ],
+ "UNV": [
   {
    "name": "Savo Soul",
    "url": "https://www.rekomo.se/produkt/savo-kontorsstol-soul-2113/",
