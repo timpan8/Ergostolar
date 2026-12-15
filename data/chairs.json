@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 15 dec 2026, ca 11.30",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 15 dec 2026, ca 18.30",
  "footer": "Morgonkollen 15 dec: inga butikspriser har ändrats och de tre toppvalen är kvar i lager. En servad RH Logic 400 med nackstöd och armstöd på Blocket i Kista har sänkts från 7 500 till 4 995 kr, med leverans inräknad enligt annonsen. Nytt på Facebook Marketplace är en Kinnarps med nackstöd i Viby för 995 kr och en utan nackstöd i Arninge för 800 kr. Steelcase Leap V2 hos Offeco är tillbaka i lager. Fynd som sålts eller tagits bort på Blocket och Facebook har flyttats till Slutsålt. De fyra CDON-stolarna är kvar till samma priser, och på Tradera finns inget nytt som passar.",
  "IN": [
   {
@@ -157,7 +157,7 @@
    "name": "HÅG H05, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-h05-5639/",
    "store": "Rekomo, Malmö",
-   "stock": "19 i lager",
+   "stock": "26 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -212,7 +212,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "261 i lager",
+   "stock": "259 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -341,7 +341,7 @@
    "name": "Herman Miller Sayl",
    "url": "https://www.rekomo.se/produkt/kontorsstol-sayl-8825-svart/",
    "store": "Rekomo",
-   "stock": "141 i lager",
+   "stock": "138 i lager",
    "state": "in",
    "tier": "Mycket bra",
    "value": 4,
@@ -462,24 +462,6 @@
    "tall": true,
    "neck": "yes",
    "why": "Ny i listan. Hög tygklädd rygg med höj- och sänkbart nackstöd och armstöd enligt specifikationen. Skickas från Göteborg med 3 års garanti.",
-   "cond": "good",
-   "condSrc": "text",
-   "condNote": "Rekomo 4/5"
-  },
-  {
-   "name": "Savo XO med nackstöd, blått tyg",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-xo-19180/",
-   "store": "Rekomo, Göteborg",
-   "stock": "1 i lager",
-   "state": "few",
-   "tier": "Mycket bra",
-   "value": 4,
-   "price": 6625,
-   "note": "5 300 exkl. moms · skick 4/5 · fri frakt över 5 000 exkl. enligt webbshoppen",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Ny i listan. Hög tygklädd rygg med justerbart nackstöd och höj- och sänkbara armstöd, och billigare än den lila XO:n med nackstöd.",
    "cond": "good",
    "condSrc": "text",
    "condNote": "Rekomo 4/5"
@@ -1055,7 +1037,7 @@
    "name": "Kinnarps Capella, mörkgrå",
    "url": "https://www.rekomo.se/produkt/kontorsstol-capella-27010/",
    "store": "Rekomo, Stockholm m.fl.",
-   "stock": "3 i lager",
+   "stock": "2 i lager",
    "state": "unv",
    "tier": "Bra",
    "value": 3,
@@ -1108,6 +1090,24 @@
   }
  ],
  "OUT": [
+  {
+   "name": "Savo XO med nackstöd, blått tyg",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-xo-19180/",
+   "store": "Rekomo, Göteborg",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Mycket bra",
+   "value": 4,
+   "price": 6625,
+   "note": "5 300 exkl. moms · skick 4/5 · fri frakt över 5 000 exkl. enligt webbshoppen",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Ny i listan. Hög tygklädd rygg med justerbart nackstöd och höj- och sänkbara armstöd, och billigare än den lila XO:n med nackstöd.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Rekomo 4/5"
+  },
   {
    "name": "Savo S3 med nackstöd, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-s3-11141/",
@@ -2246,5 +2246,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-15T10:30:02.107Z"
+ "autoChecked": "2026-12-15T17:30:03.699Z"
 }
