@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 19.45",
- "footer": "Morgonkollen 16 dec: de tre toppvalen är kvar i lager till samma pris. Nytt fynd: en blå Kinnarps med hög rygg, nackstöd och armstöd i nyskick för 1 500 kr i centrala Stockholm. Två Officeline-stolar med nackstöd hos BBS i Solna har lagts till (3 494 och 4 994 kr). Fem stolar hos Yllw Factory är också nya, bland dem Höganäs Plus +561 för 4 875 kr och Malmstolen Classic 4000 för 8 625 kr, men Yllw anger inte frakten. Det högre priset på Yllws sidor är ett överstruket ordinarie pris, så de noteringarna är rättade. Alla aktiva fynd på Blocket, Facebook och Tradera är kvar till samma pris.",
+ "footer": "Kvällskollen 16 dec: de tre toppvalen är kvar i lager till samma pris, och alla aktiva fynd på Blocket, Facebook och Tradera ligger kvar. Tio nya fynd i Stockholmsområdet har lagts till från Blocket, som datorns sökord hade missat. Bäst är en Sverigestolen 817 med nackstöd på Götgatan för 1 000 kr och en RH Logic 4 med nackstöd i skick som ny för 3 100 kr i Södertälje. Flera av annonserna har legat ute i veckor eller månader, så fråga först om stolen finns kvar. Kinnarps 9000 med nackstöd i läder hos Yllw Factory är borttagen. Ergoff Coreza 24/7 hos CDON kostar nu 10 051 kr.",
  "IN": [
   {
    "name": "RH Logic 400, svart",
@@ -563,13 +563,13 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 10040,
-   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 040 kr 15 dec kväll (9 984 kr på morgonen)",
+   "price": 10051,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 051 kr 16 dec kväll (10 040 kr dagen innan)",
    "back": "pad",
    "tall": true,
    "neck": "yes",
    "neckNote": "monterat enligt produktbilden",
-   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 040 kr med fri frakt – strax över budgeten men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
+   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 051 kr med fri frakt – strax över budgeten men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
    "h24": true,
    "cond": "new",
    "condSrc": "text",
@@ -1163,26 +1163,6 @@
    "cond": "good",
    "condSrc": "båda",
    "condNote": "Yllw 4/5, få synliga spår"
-  },
-  {
-   "store": "Yllw Factory",
-   "stock": "1 tillgänglig",
-   "state": "unv",
-   "back": "pad",
-   "tall": true,
-   "name": "Kinnarps 9000 med nackstöd i läder, svart tyg",
-   "url": "https://factory.yllw.com/kinnarps/kontorsstol-9000-78",
-   "tier": "Mycket bra",
-   "value": 3,
-   "price": 8625,
-   "neck": "yes",
-   "neckNote": "i läder, monterat",
-   "note": "6 900 exkl. moms · skick 4/5 · 3 års garanti · frakt ej angiven",
-   "why": "Ny i listan. Hög stoppad rygg, ställbar svank, nackstöd och armstöd. Liknande stolar kostar 5 000–6 000 kr på Blocket, men här ingår 3 års garanti.",
-   "cond": "good",
-   "condSrc": "båda",
-   "condNote": "Yllw 4/5, få synliga spår",
-   "missing": "2026-12-16T17:45:01.909Z"
   },
   {
    "store": "Yllw Factory",
@@ -2356,6 +2336,26 @@
    "neck": "no",
    "why": "RP har tagit bort produktsidan, och Rekomo listar ingen Gesture.",
    "missing": "2026-11-22T18:47:47.169Z"
+  },
+  {
+   "store": "Yllw Factory",
+   "stock": "Borttagen",
+   "state": "out",
+   "back": "pad",
+   "tall": true,
+   "name": "Kinnarps 9000 med nackstöd i läder, svart tyg",
+   "url": "https://factory.yllw.com/kinnarps/kontorsstol-9000-78",
+   "tier": "Mycket bra",
+   "value": 3,
+   "price": 8625,
+   "neck": "yes",
+   "neckNote": "i läder, monterat",
+   "note": "6 900 exkl. moms · skick 4/5 · 3 års garanti · frakt ej angiven",
+   "why": "Produktsidan är borttagen hos Yllw Factory (404 den 16 dec).",
+   "cond": "good",
+   "condSrc": "båda",
+   "condNote": "Yllw 4/5, få synliga spår",
+   "missing": "2026-12-16T17:45:01.909Z"
   }
  ],
  "PICKS": [
@@ -2363,7 +2363,7 @@
    "label": "Bäst för dig",
    "name": "RH Logic 400 med nackstöd, mörkgrå",
    "store": "AKIAB",
-   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – billigaste butiksexemplaret med nackstöd i listan. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Billigare alternativ från Blocket: servad Logic 400 med nackstöd och armstöd i Kista, sänkt till 4 995 kr med leverans inräknad (se Ej verifierade).",
+   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – billigaste butiksexemplaret med nackstöd i listan. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Billigare alternativ från Blocket (se fynden): Logic 4 med nackstöd och luftpumpat svankstöd i skick som ny för 3 100 kr i Södertälje, och servad Logic 400 i Kista för 4 995 kr med leverans inräknad.",
    "where": "AKIAB, Järfälla · få i lager · hämtning i Järfälla"
   },
   {
