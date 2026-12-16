@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 13.00",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 18.45",
  "footer": "Morgonkollen 16 dec: de tre toppvalen är kvar i lager till samma pris. Nytt fynd: en blå Kinnarps med hög rygg, nackstöd och armstöd i nyskick för 1 500 kr i centrala Stockholm. Två Officeline-stolar med nackstöd hos BBS i Solna har lagts till (3 494 och 4 994 kr). Fem stolar hos Yllw Factory är också nya, bland dem Höganäs Plus +561 för 4 875 kr och Malmstolen Classic 4000 för 8 625 kr, men Yllw anger inte frakten. Det högre priset på Yllws sidor är ett överstruket ordinarie pris, så de noteringarna är rättade. Alla aktiva fynd på Blocket, Facebook och Tradera är kvar till samma pris.",
  "IN": [
   {
@@ -18,24 +18,6 @@
    "neckNote": "+1 130 kr hos Rekomo",
    "why": "Slut sedan i morse 19 nov (0 i lager hos RP). Hög stoppad Logic 400 med luftsvank, men utan nackstöd. Med nackstöd blir den cirka 9 250 kr plus frakt, dyrare än Logic 400 med nackstöd hos Rekomo.",
    "h24m": true
-  },
-  {
-   "name": "HÅG Capisco 8106",
-   "url": "https://www.rekomo.se/produkt/sadelstol-capisco-8106-8428/",
-   "store": "Rekomo, Stockholm",
-   "stock": "1 i lager",
-   "state": "few",
-   "tier": "Specialfall",
-   "value": 3,
-   "price": 8750,
-   "note": "7 000 exkl. moms",
-   "back": "saddle",
-   "tall": false,
-   "neck": "no",
-   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande.",
-   "cond": "unk",
-   "condSrc": "foto",
-   "condNote": "studiobild utan detaljer, skick ej angivet"
   },
   {
    "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
@@ -229,7 +211,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "259 i lager",
+   "stock": "263 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -824,25 +806,6 @@
    "neckNote": "monterat, höj- och vinkelbart",
    "why": "Ny i listan. Stoppad rygg (53–59 cm hög), justerbart nackstöd och armstöd för 3 494 kr från Solna. Enklare märke än RH och Kinnarps.",
    "condNote": "inga synliga skador på fotot"
-  },
-  {
-   "store": "BBS, Solna",
-   "stock": "I lager",
-   "state": "in",
-   "tier": "Bra",
-   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "cond": "good",
-   "condSrc": "foto",
-   "name": "Officeline Surf Synkron med nackstöd, svart tyg",
-   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-officeline-surf-synkron-svart",
-   "value": 3,
-   "price": 4994,
-   "neckNote": "monterat (syns på fotot)",
-   "why": "Ny i listan. Hög stoppad rygg, nackstöd i tyg och armstöd. För samma pris finns RH Extend 220 med nackstöd hos samma butik, som är en bättre stol.",
-   "condNote": "ser helt ut på fotot"
   }
  ],
  "UNV": [
@@ -1218,7 +1181,8 @@
    "why": "Ny i listan. Hög stoppad rygg, ställbar svank, nackstöd och armstöd. Liknande stolar kostar 5 000–6 000 kr på Blocket, men här ingår 3 års garanti.",
    "cond": "good",
    "condSrc": "båda",
-   "condNote": "Yllw 4/5, få synliga spår"
+   "condNote": "Yllw 4/5, få synliga spår",
+   "missing": "2026-12-16T17:45:01.909Z"
   },
   {
    "store": "Yllw Factory",
@@ -1241,6 +1205,43 @@
   }
  ],
  "OUT": [
+  {
+   "store": "BBS, Solna",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Bra",
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "cond": "good",
+   "condSrc": "foto",
+   "name": "Officeline Surf Synkron med nackstöd, svart tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-officeline-surf-synkron-svart",
+   "value": 3,
+   "price": 4994,
+   "neckNote": "monterat (syns på fotot)",
+   "why": "Ny i listan. Hög stoppad rygg, nackstöd i tyg och armstöd. För samma pris finns RH Extend 220 med nackstöd hos samma butik, som är en bättre stol.",
+   "condNote": "ser helt ut på fotot"
+  },
+  {
+   "name": "HÅG Capisco 8106",
+   "url": "https://www.rekomo.se/produkt/sadelstol-capisco-8106-8428/",
+   "store": "Rekomo, Stockholm",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Specialfall",
+   "value": 3,
+   "price": 8750,
+   "note": "7 000 exkl. moms",
+   "back": "saddle",
+   "tall": false,
+   "neck": "no",
+   "why": "Slut sedan 21 nov. Sadelstol för aktivt sittande.",
+   "cond": "unk",
+   "condSrc": "foto",
+   "condNote": "studiobild utan detaljer, skick ej angivet"
+  },
   {
    "name": "Savo XO med nackstöd, blått tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-xo-19180/",
@@ -2380,5 +2381,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-16T12:00:03.072Z"
+ "autoChecked": "2026-12-16T17:45:01.909Z"
 }
