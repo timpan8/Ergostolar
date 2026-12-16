@@ -1,7 +1,24 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 08.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 12.15",
  "footer": "Morgonkollen 16 dec: de tre toppvalen är kvar i lager till samma pris. Nytt fynd: en blå Kinnarps med hög rygg, nackstöd och armstöd i nyskick för 1 500 kr i centrala Stockholm. Två Officeline-stolar med nackstöd hos BBS i Solna har lagts till (3 494 och 4 994 kr). Fem stolar hos Yllw Factory är också nya, bland dem Höganäs Plus +561 för 4 875 kr och Malmstolen Classic 4000 för 8 625 kr, men Yllw anger inte frakten. Det högre priset på Yllws sidor är ett överstruket ordinarie pris, så de noteringarna är rättade. Alla aktiva fynd på Blocket, Facebook och Tradera är kvar till samma pris.",
  "IN": [
+  {
+   "name": "RH Logic 400, svart",
+   "url": "https://rp.se/produkt/rh-logic-400-svart-2/",
+   "store": "RP",
+   "stock": "2 i lager",
+   "state": "few",
+   "tier": "Mycket bra",
+   "value": 3,
+   "price": 8119,
+   "note": "6 495 exkl. moms · frakt ej angiven",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "+1 130 kr hos Rekomo",
+   "why": "Slut sedan i morse 19 nov (0 i lager hos RP). Hög stoppad Logic 400 med luftsvank, men utan nackstöd. Med nackstöd blir den cirka 9 250 kr plus frakt, dyrare än Logic 400 med nackstöd hos Rekomo.",
+   "h24m": true
+  },
   {
    "name": "HÅG Capisco 8106",
    "url": "https://www.rekomo.se/produkt/sadelstol-capisco-8106-8428/",
@@ -1954,23 +1971,6 @@
    "h24m": true
   },
   {
-   "name": "RH Logic 400, svart",
-   "url": "https://rp.se/produkt/rh-logic-400-svart-2/",
-   "store": "RP",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Mycket bra",
-   "value": 3,
-   "price": 8119,
-   "note": "6 495 exkl. moms · frakt ej angiven",
-   "back": "pad",
-   "tall": true,
-   "neck": "opt",
-   "neckNote": "+1 130 kr hos Rekomo",
-   "why": "Slut sedan i morse 19 nov (0 i lager hos RP). Hög stoppad Logic 400 med luftsvank, men utan nackstöd. Med nackstöd blir den cirka 9 250 kr plus frakt, dyrare än Logic 400 med nackstöd hos Rekomo.",
-   "h24m": true
-  },
-  {
    "name": "RH Mereo 300 med nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-mereo-300-16479/",
    "store": "Rekomo, Stockholm",
@@ -2380,5 +2380,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-16T07:45:03.694Z"
+ "autoChecked": "2026-12-16T11:15:02.753Z"
 }
