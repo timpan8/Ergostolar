@@ -1,24 +1,7 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 17 dec 2026, ca 09.00",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 17 dec 2026, ca 11.45",
  "footer": "Morgonkollen 17 dec: de tre toppvalen ligger kvar i lager till samma pris, och alla 40 aktiva Blocket-fynd, fem Facebook-fynd och två Tradera-fynd finns kvar oförändrade. Datorns morgonkontroll kördes inte (låset satt fast), så toppvalen, CDON, Lomax och Cirkulärfabriken kollades för hand. Ergoff Coreza 24/7 hos CDON har gått upp lite, till 10 090 kr. Inga nya stolar i dag: de nya Tradera-annonserna med nackstöd (Sverigestolen 814, Kinnarps 9000) hämtas bara i Jönköping och Göteborg, och Facebook gav inga nya träffar.",
  "IN": [
-  {
-   "name": "RH Logic 400, svart",
-   "url": "https://rp.se/produkt/rh-logic-400-svart-2/",
-   "store": "RP",
-   "stock": "2 i lager",
-   "state": "few",
-   "tier": "Mycket bra",
-   "value": 3,
-   "price": 8119,
-   "note": "6 495 exkl. moms · frakt ej angiven",
-   "back": "pad",
-   "tall": true,
-   "neck": "opt",
-   "neckNote": "+1 130 kr hos Rekomo",
-   "why": "Slut sedan i morse 19 nov (0 i lager hos RP). Hög stoppad Logic 400 med luftsvank, men utan nackstöd. Med nackstöd blir den cirka 9 250 kr plus frakt, dyrare än Logic 400 med nackstöd hos Rekomo.",
-   "h24m": true
-  },
   {
    "name": "RH Logic 400, hög rygg, nackstöd (svart/grön)",
    "url": "https://factory.yllw.com/en/rh/kontorsstol-logic-400-hog-rygg-9",
@@ -1053,24 +1036,6 @@
    "condNote": "renoveras, ny klädsel, 4/5 efter"
   },
   {
-   "name": "Kinnarps Capella, mörkgrå",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-capella-27010/",
-   "store": "Rekomo, Stockholm m.fl.",
-   "stock": "2 i lager",
-   "state": "unv",
-   "tier": "Bra",
-   "value": 3,
-   "price": 5188,
-   "note": "4 150 exkl. moms · skick 3/5 · 3 års garanti · frakt tillkommer, pris ej angivet",
-   "back": "pad",
-   "tall": true,
-   "neck": "unk",
-   "why": "Stoppad Kinnarps med hög rygg, tio finns i Stockholm, men nackstöd nämns inte och skicket är bara 3/5.",
-   "cond": "good",
-   "condSrc": "text",
-   "condNote": "Rekomo 4/5"
-  },
-  {
    "name": "Savo Maxikon med nackstöd, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-maxikon-8434/",
    "store": "Rekomo, Göteborg",
@@ -1185,6 +1150,41 @@
   }
  ],
  "OUT": [
+  {
+   "name": "Kinnarps Capella, mörkgrå",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-capella-27010/",
+   "store": "Rekomo, Stockholm m.fl.",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Bra",
+   "value": 3,
+   "price": 5188,
+   "note": "4 150 exkl. moms · skick 3/5 · 3 års garanti · frakt tillkommer, pris ej angivet",
+   "back": "pad",
+   "tall": true,
+   "neck": "unk",
+   "why": "Stoppad Kinnarps med hög rygg, tio finns i Stockholm, men nackstöd nämns inte och skicket är bara 3/5.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Rekomo 4/5"
+  },
+  {
+   "name": "RH Logic 400, svart",
+   "url": "https://rp.se/produkt/rh-logic-400-svart-2/",
+   "store": "RP",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Mycket bra",
+   "value": 3,
+   "price": 8119,
+   "note": "6 495 exkl. moms · frakt ej angiven",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "+1 130 kr hos Rekomo",
+   "why": "Slut sedan i morse 19 nov (0 i lager hos RP). Hög stoppad Logic 400 med luftsvank, men utan nackstöd. Med nackstöd blir den cirka 9 250 kr plus frakt, dyrare än Logic 400 med nackstöd hos Rekomo.",
+   "h24m": true
+  },
   {
    "store": "BBS, Solna",
    "stock": "Slut",
@@ -2381,5 +2381,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-17T08:00:03.892Z"
+ "autoChecked": "2026-12-17T10:45:04.114Z"
 }
