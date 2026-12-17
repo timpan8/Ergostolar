@@ -1,6 +1,6 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 16 dec 2026, ca 19.45",
- "footer": "Kvällskollen 16 dec: de tre toppvalen är kvar i lager till samma pris, och alla aktiva fynd på Blocket, Facebook och Tradera ligger kvar. Tio nya fynd i Stockholmsområdet har lagts till från Blocket, som datorns sökord hade missat. Bäst är en Sverigestolen 817 med nackstöd på Götgatan för 1 000 kr och en RH Logic 4 med nackstöd i skick som ny för 3 100 kr i Södertälje. Flera av annonserna har legat ute i veckor eller månader, så fråga först om stolen finns kvar. Kinnarps 9000 med nackstöd i läder hos Yllw Factory är borttagen. Ergoff Coreza 24/7 hos CDON kostar nu 10 051 kr.",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 17 dec 2026, ca 09.00",
+ "footer": "Morgonkollen 17 dec: de tre toppvalen ligger kvar i lager till samma pris, och alla 40 aktiva Blocket-fynd, fem Facebook-fynd och två Tradera-fynd finns kvar oförändrade. Datorns morgonkontroll kördes inte (låset satt fast), så toppvalen, CDON, Lomax och Cirkulärfabriken kollades för hand. Ergoff Coreza 24/7 hos CDON har gått upp lite, till 10 090 kr. Inga nya stolar i dag: de nya Tradera-annonserna med nackstöd (Sverigestolen 814, Kinnarps 9000) hämtas bara i Jönköping och Göteborg, och Facebook gav inga nya träffar.",
  "IN": [
   {
    "name": "RH Logic 400, svart",
@@ -211,7 +211,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "263 i lager",
+   "stock": "261 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -563,13 +563,13 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 10051,
-   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 051 kr 16 dec kväll (10 040 kr dagen innan)",
+   "price": 10090,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 090 kr 17 dec morgon (10 051 kr 16 dec kväll)",
    "back": "pad",
    "tall": true,
    "neck": "yes",
    "neckNote": "monterat enligt produktbilden",
-   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 051 kr med fri frakt – strax över budgeten men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
+   "why": "Ny 24/7-stol med hög stoppad rygg, nackstöd och justerbara armstöd för 10 090 kr med fri frakt – strax över budgeten men inom 24/7-gränsen på 14 000 kr. Produktsidan saknar specifikationer, så mått och garanti är okända.",
    "h24": true,
    "cond": "new",
    "condSrc": "text",
@@ -2381,5 +2381,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-16T18:45:01.976Z"
+ "autoChecked": "2026-12-17T08:00:03.892Z"
 }

@@ -1826,7 +1826,8 @@
   "cond": "good",
   "condSrc": "båda",
   "condNote": "säljaren: sparsamt använd, fint skick",
-  "newPrice": 7395
+  "newPrice": 7395,
+  "img": "2f543d8a0da62fe35f8fcb8780b537e9"
  },
  "fa32f63f5": {
   "name": "RH Logic 400 (Logic 4) med nackstöd, svart",
@@ -1848,7 +1849,8 @@
   "cond": "new",
   "condSrc": "båda",
   "condNote": "säljaren: som ny, sparsamt använd",
-  "h24m": true
+  "h24m": true,
+  "img": "ba33e3c6b599379fc59f0ab5c18d841e"
  },
  "fc25de51c": {
   "name": "Höganäs +382 med nackstöd, svart",
@@ -1869,7 +1871,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/24986917/49504515-061d-4ede-bf35-534c0d757a19",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "inga tydliga skador på fotot"
+  "condNote": "inga tydliga skador på fotot",
+  "img": "b3967186eab2ee061686be207028f3c5"
  },
  "f388431c4": {
   "name": "RH Logic 400 med nackstöd, svart (armstöd behöver lagas)",
@@ -1891,7 +1894,8 @@
   "cond": "worn",
   "condSrc": "båda",
   "condNote": "armstöd trasigt, resten bra enligt säljaren",
-  "h24m": true
+  "h24m": true,
+  "img": "c9a0161cd20408a177982c663beef3f3"
  },
  "feba85e0": {
   "name": "BE-GE Sverigestolen 817 med nackstöd, röd",
@@ -1913,7 +1917,8 @@
   "cond": "worn",
   "condSrc": "text",
   "condNote": "lite sliten nedanför ryggstödet",
-  "newPrice": 12000
+  "newPrice": 12000,
+  "img": "3efe0f613a3c3c45f60e6261f16bd80d"
  },
  "f6f85b7e9": {
   "name": "Höganäs med nackstöd, svart (modell ej angiven)",
@@ -1934,7 +1939,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/27699390/7b0f31c7-88f5-4ea3-8527-3f22e81a821c",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: gott skick"
+  "condNote": "säljaren: gott skick",
+  "img": "ae3ddc4d26c8476387e675052f28dd99"
  },
  "f330eb6fd": {
   "name": "Höganäs +361 med nackstöd, svart",
@@ -1954,7 +1960,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28621040/db3ba8b6-8289-4170-b675-272fa26ac7f7",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "inget tydligt slitage på fotot"
+  "condNote": "inget tydligt slitage på fotot",
+  "img": "d52c6d9e21c206a3b3a8a60167e87a15"
  },
  "f62d1fe47": {
   "name": "BE-GE Sverigestolen med nackstöd, svart",
@@ -1975,7 +1982,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/25044022/bd396419-e7c2-4d1c-a90d-102a020746f9",
   "cond": "worn",
   "condSrc": "foto",
-  "condNote": "blanknött klädsel på sits och rygg"
+  "condNote": "blanknött klädsel på sits och rygg",
+  "img": "66a82cac3482a75981c1fdfa634691b6"
  },
  "ff3324b46": {
   "name": "Malmstolen 4000 med nackstöd, ny klädsel",
@@ -1996,7 +2004,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/26321916/40a4fd71-a04f-40ef-90e3-ded2b8a2ce61",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: ny klädsel, servad"
+  "condNote": "säljaren: ny klädsel, servad",
+  "img": "edc10177333363db09a916d3056edd73"
  },
  "f1b2086a9": {
   "name": "Officeline med nackstöd, svart, genomgången",
@@ -2016,6 +2025,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/28859607/c36a526b-903a-4f95-99a6-677f500ffeda",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: som ny"
+  "condNote": "säljaren: som ny",
+  "img": "f1476b3edb1140def4f7abd43b91b7b2"
  }
 }
