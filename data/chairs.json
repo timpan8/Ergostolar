@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 17 dec 2026, ca 12.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 17 dec 2026, ca 18.30",
  "footer": "Morgonkollen 17 dec: de tre toppvalen ligger kvar i lager till samma pris, och alla 40 aktiva Blocket-fynd, fem Facebook-fynd och två Tradera-fynd finns kvar oförändrade. Datorns morgonkontroll kördes inte (låset satt fast), så toppvalen, CDON, Lomax och Cirkulärfabriken kollades för hand. Ergoff Coreza 24/7 hos CDON har gått upp lite, till 10 090 kr. Inga nya stolar i dag: de nya Tradera-annonserna med nackstöd (Sverigestolen 814, Kinnarps 9000) hämtas bara i Jönköping och Göteborg, och Facebook gav inga nya träffar.",
  "IN": [
   {
@@ -194,7 +194,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "261 i lager",
+   "stock": "258 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -1266,8 +1266,8 @@
    "state": "out",
    "tier": "Mycket bra",
    "value": 4,
-   "price": 5563,
-   "note": "4 450 exkl. moms · skick 4/5",
+   "price": 5490,
+   "note": "4 392exkl. moms · skick 4/5",
    "back": "pad",
    "tall": false,
    "neck": "yes",
@@ -2381,5 +2381,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-17T11:45:02.590Z"
+ "autoChecked": "2026-12-17T17:30:04.208Z"
 }
