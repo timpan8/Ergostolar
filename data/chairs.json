@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 18 dec 2026, ca 18.00",
- "footer": "Morgonkollen 18 dec: de tre toppvalen ligger kvar i lager till samma pris, och CDON (Leap V2 ×2, Aeron, Ergoff Coreza 24/7) är oförändrade. Sju Rekomo-stolar är i lager igen, bland dem Extend med nackstöd för 4 188 kr (utan armstöd) och Logic 400 med nackstöd i Göteborg för 7 188 kr, båda plus frakt. Nya fynd: två Kinnarps 8000 med integrerat nackstöd i Stockholm för 2 500 kr styck (Blocket i nyskick och Facebook i gott skick). Alla 40 Blocket-fynd, fem Facebook- och två Tradera-fynd finns kvar oförändrade.",
+ "footer": "Kvällskollen 18 dec: de tre toppvalen ligger kvar i lager till samma pris, och CDON (Leap V2 ×2, Aeron, Ergoff Coreza 24/7) och Traderas två fynd är oförändrade. Lomax 24/7 Camira är tillbaka på 6 749 kr inkl. moms och fri frakt. Nytt fynd: Kinnarps med justerbart integrerat nackstöd i nyskick för 2 500 kr i Stockholm på Facebook (hämtning eller leverans till dörren). Två Blocket-fynd är sålda: Kinnarps 9000 ComfortControl i Trosa och Sverigestolen 817 vid Götgatan. Inga nya passande stolar på Tradera eller i Blockets extra sökningar (RH Logic 400 i Nynäshamn för 10 000 kr ligger över budget).",
  "IN": [
   {
    "name": "RH Extend med armstöd, svart",
@@ -890,8 +890,8 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 6874,
-   "note": "inkl. moms (5 499 exkl.) · ny, inte begagnad · fri frakt enligt sidan · leverans 1–3 vardagar · höjt från 6 749 kr",
+   "price": 6749,
+   "note": "inkl. moms (5 399 exkl.) · ny, inte begagnad · fri frakt enligt sidan · leverans 1–3 vardagar · sänkt från 6 874 kr 18 dec",
    "back": "pad",
    "tall": true,
    "neck": "yes",
