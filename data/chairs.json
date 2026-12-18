@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 18 dec 2026, ca 11.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 18 dec 2026, ca 18.00",
  "footer": "Morgonkollen 18 dec: de tre toppvalen ligger kvar i lager till samma pris, och CDON (Leap V2 ×2, Aeron, Ergoff Coreza 24/7) är oförändrade. Sju Rekomo-stolar är i lager igen, bland dem Extend med nackstöd för 4 188 kr (utan armstöd) och Logic 400 med nackstöd i Göteborg för 7 188 kr, båda plus frakt. Nya fynd: två Kinnarps 8000 med integrerat nackstöd i Stockholm för 2 500 kr styck (Blocket i nyskick och Facebook i gott skick). Alla 40 Blocket-fynd, fem Facebook- och två Tradera-fynd finns kvar oförändrade.",
  "IN": [
   {
@@ -325,7 +325,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "258 i lager",
+   "stock": "216 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -2402,5 +2402,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-18T10:45:02.216Z"
+ "autoChecked": "2026-12-18T17:00:03.844Z"
 }
