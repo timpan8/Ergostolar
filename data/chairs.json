@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 19 dec 2026, ca 08.45",
- "footer": "Kvällskollen 18 dec: de tre toppvalen ligger kvar i lager till samma pris, och CDON (Leap V2 ×2, Aeron, Ergoff Coreza 24/7) och Traderas två fynd är oförändrade. Lomax 24/7 Camira är tillbaka på 6 749 kr inkl. moms och fri frakt. Nytt fynd: Kinnarps med justerbart integrerat nackstöd i nyskick för 2 500 kr i Stockholm på Facebook (hämtning eller leverans till dörren). Två Blocket-fynd är sålda: Kinnarps 9000 ComfortControl i Trosa och Sverigestolen 817 vid Götgatan. Inga nya passande stolar på Tradera eller i Blockets extra sökningar (RH Logic 400 i Nynäshamn för 10 000 kr ligger över budget).",
+ "footer": "Morgonkollen 19 dec: de tre toppvalen ligger kvar i lager till samma pris. RH Mereo 220 i grått hos Rekomo i Stockholm är tillbaka (4 750 kr, hög rygg men utan nackstöd), och Rekomos två Kinnarps 6000/8000 med hög rygg är slutsålda. Ny i listan: RH Logic 220 hos BBS för 8 744 kr, utan nackstöd. Ergoff Coreza 24/7 på CDON har sjunkit något till 10 036 kr; övriga CDON-stolar och Lomax 24/7 Camira är oförändrade. Bland fynden: ny Blocket-annons på en Kinnarps 8000 med nackstöd i Enskededalen för 2 500 kr, Kinnarps med nackstöd i blått tyg i city sänkt till 1 250 kr och den lila Kinnarps-stolen i city är borta. Inget nytt som passar på Tradera eller Facebook (Traderas nya stolar hämtas i Varberg, Norrköping och Göteborg).",
  "IN": [
   {
    "name": "RH Mereo 220, grå",
@@ -13,9 +13,13 @@
    "price": 4750,
    "note": "3 800 exkl. moms · skick 4/5",
    "back": "pad",
-   "tall": false,
-   "neck": "unk",
-   "why": "Såld sedan förra kollen. Nackstöd och ryggens höjd angavs inte."
+   "tall": true,
+   "neck": "opt",
+   "why": "Tillbaka i lager 19 dec (ett exemplar). Hög stoppad rygg i grått tyg, utan armstöd och nackstöd på fotot – nackstöd får köpas till.",
+   "neckNote": "inget nackstöd på fotot – tillval hos RH",
+   "cond": "good",
+   "condSrc": "båda",
+   "condNote": "säljaren: skick 4/5, inget slitage på fotot"
   },
   {
    "name": "RH Extend med armstöd, svart",
@@ -656,8 +660,8 @@
    "state": "in",
    "tier": "Specialfall",
    "value": 3,
-   "price": 10090,
-   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 090 kr 17 dec morgon (10 051 kr 16 dec kväll)",
+   "price": 10036,
+   "note": "inkl. moms · ny, inte begagnad · fri frakt · 10 036 kr 19 dec (10 090 kr 17 dec)",
    "back": "pad",
    "tall": true,
    "neck": "yes",
@@ -899,6 +903,25 @@
    "neckNote": "monterat, höj- och vinkelbart",
    "why": "Ny i listan. Stoppad rygg (53–59 cm hög), justerbart nackstöd och armstöd för 3 494 kr från Solna. Enklare märke än RH och Kinnarps.",
    "condNote": "inga synliga skador på fotot"
+  },
+  {
+   "name": "RH Logic 220, svart tyg, armstöd",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-rh-logic-220-svart-tyg",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 2,
+   "price": 8744,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "inget nackstöd på fotot – tillval hos RH",
+   "why": "Ny i listan 19 dec. Hög stoppad rygg med luftpumpat svankstöd och armstöd, men utan nackstöd och dyr: Logic 400 Elite med nackstöd kostar 9 369 kr i samma butik.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: rent, inget synligt slitage"
   }
  ],
  "UNV": [
