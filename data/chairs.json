@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 20 dec 2026, ca 08.00",
- "footer": "Kvällskollen 19 dec: de tre toppvalen ligger kvar i lager till samma pris (AKIAB:s Logic 400 med nackstöd 6 000 kr, 2 i lager; BBS Extend 220 4 994 kr; BBS Logic 400 Elite 24/7 9 369 kr). Ergoff Coreza 24/7 på CDON har stigit från 10 036 till 11 827 kr; övriga CDON-stolar och Lomax 24/7 Camira (6 749 kr, 9 i lager) är oförändrade. Bland fynden: ny Blocket-annons på en Interstuhl med hög stoppad rygg och nackstöd i Trångsund för 700 kr, och annonsen med två Kinnarps 8000/9000 i Enskededalen är borta (8000:an finns kvar i egen annons för 2 500 kr). Inget nytt som passar på Tradera eller Facebook (Traderas nya stolar hämtas i Varberg).",
+ "footer": "Morgonkollen 20 dec: de tre toppvalen ligger kvar i lager till samma pris (AKIAB:s Logic 400 med nackstöd 6 000 kr, 2 i lager; BBS Extend 220 4 994 kr; BBS Logic 400 Elite 24/7 9 369 kr). Tre stolar med hög stoppad rygg och nackstöd är nya i listan: Edsbyn Eve 300 (4 119 kr) och Brizley Relax (3 744 kr) hos BBS i Solna samt en Malmstolen Classic 4000 med nya armstöd hos Yllw (7 375 kr, frakt ej angiven). CDON-stolarna (Leap V2 8 563 och 7 618 kr, Aeron B 6 690 kr, Ergoff Coreza 24/7 11 827 kr) och Lomax 24/7 Camira (6 749 kr, 9 i lager) är oförändrade. Alla fynd på Blocket, Facebook och Tradera finns kvar till samma pris, och inget nytt som passar har dykt upp där sedan i går kväll.",
  "IN": [
   {
    "name": "RH Mereo 220, grå",
@@ -922,6 +922,44 @@
    "cond": "good",
    "condSrc": "foto",
    "condNote": "foto: rent, inget synligt slitage"
+  },
+  {
+   "name": "Edsbyn Eve 300 med nackstöd, mörkbrunt tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-edsbyn-eve-300-morkbrun-tyg",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4119,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan 20 dec. Svensk Edsbyn Eve 300 med hög stoppad rygg i mörkbrunt tyg, nackstöd, armstöd som ställs i höjd, bredd och djup och fot i aluminium för 4 119 kr. Butiken beskriver inte skicket närmare.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: helt tyg, inget synligt slitage"
+  },
+  {
+   "name": "Brizley Relax med nackstöd, svart tyg",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-brizley-relax-svart",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 3,
+   "price": 3744,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat",
+   "why": "Ny i listan 20 dec. Hög stoppad rygg i svart tyg, nackstöd, armstöd och pumpbart svankstöd för 3 744 kr. Enklare märke än RH och Kinnarps – för 1 250 kr mer finns RH Extend 220 med nackstöd i samma butik.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "foto: rent tyg, inget synligt slitage"
   }
  ],
  "UNV": [
@@ -1280,6 +1318,25 @@
    "cond": "good",
    "condSrc": "båda",
    "condNote": "Yllw 4/5, få synliga spår"
+  },
+  {
+   "name": "Malmstolen Classic 4000 med nackstöd, nya armstöd, svart tyg",
+   "url": "https://factory.yllw.com/malmstolen/kontorsstol-classic-4000-17",
+   "store": "Yllw Factory",
+   "stock": "3 tillgängliga",
+   "state": "unv",
+   "tier": "Mycket bra",
+   "value": 4,
+   "price": 7375,
+   "note": "5 900 exkl. moms · skick 4/5 · 3 års garanti · sitthöjd 46–59 cm · frakt ej angiven",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "monterat (syns på bilden)",
+   "why": "Ny i listan 20 dec. Svensktillverkad Malmstolen Classic 4000 helklädd i svart tyg med hög rygg, nackstöd och helt nya armstöd – 1 250 kr billigare än Yllws andra Classic 4000 med nackstöd. Fråga Yllw om frakt till Stockholm (010-209 09 03).",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Yllw 4/5; bilden är en studiobild"
   }
  ],
  "OUT": [
