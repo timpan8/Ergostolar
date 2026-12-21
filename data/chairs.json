@@ -1,7 +1,38 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 21 dec 2026, ca 08.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 21 dec 2026, ca 10.15",
  "footer": "Morgonkollen 21 dec: nya 24/7-stolen Ergoff Coreza på CDON har sjunkit från 11 827 till 9 965 kr med fri frakt – första gången under 10 000 kr, men priset har svängt flera gånger den senaste veckan. Övriga butiksstolar är oförändrade och de tre toppvalen ligger kvar i lager till samma pris (AKIAB:s Logic 400 med nackstöd 6 000 kr, 2 i lager; BBS Extend 220 4 994 kr; BBS Logic 400 Elite 24/7 9 369 kr). CDON:s Leap V2 (8 563 och 7 618 kr), Aeron B (6 690 kr) och Lomax 24/7 Camira (6 749 kr, 9 i lager) är kollade för hand och oförändrade. Bland fynden har den nyklädda Logic 400 i Norsborg sänkts från 6 500 till 6 000 kr; alla andra fynd på Blocket, Facebook och Tradera finns kvar till samma pris. Inget nytt som passar har dykt upp – de nya annonserna var mesh- eller gamingstolar eller låg utanför Stockholmsområdet.",
  "IN": [
+  {
+   "name": "RH Extend med armstöd",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681/",
+   "store": "Rekomo",
+   "stock": "6 i lager",
+   "state": "in",
+   "tier": "Bra",
+   "value": 4,
+   "price": 4188,
+   "note": "3 350 exkl. moms · skick 4/5",
+   "back": "pad",
+   "tall": true,
+   "neck": "opt",
+   "neckNote": "+1 868 kr",
+   "why": "Slut sedan 21 nov. Extend med armstöd, nackstöd kan köpas till."
+  },
+  {
+   "name": "RH Extend med arm- och nackstöd, svart",
+   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681-15531/",
+   "store": "Rekomo",
+   "stock": "6 i lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 5,
+   "price": 5125,
+   "note": "4 100 exkl. moms · skick 4/5 · 3 års garanti",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "why": "Slut sedan 21 nov kl. 11.45 (Ej i lager). Armstöd och Extend-nackstöd ingick för drygt 5 100 kr, bevaka om den kommer tillbaka."
+  },
   {
    "name": "RH Mereo 220, grå",
    "url": "https://www.rekomo.se/produkt/kontorsstol-mereo-11164-gra-rh-arbetsstol/",
@@ -1667,22 +1698,6 @@
    "h24m": true
   },
   {
-   "name": "RH Extend med armstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681/",
-   "store": "Rekomo",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Bra",
-   "value": 4,
-   "price": 4188,
-   "note": "3 350 exkl. moms · skick 4/5",
-   "back": "pad",
-   "tall": true,
-   "neck": "opt",
-   "neckNote": "+1 868 kr",
-   "why": "Slut sedan 21 nov. Extend med armstöd, nackstöd kan köpas till."
-  },
-  {
    "name": "Kinnarps 9000 med nackstöd i läder, svart tyg",
    "url": "https://factory.yllw.com/en/kinnarps/kontorsstol-9000-59",
    "store": "Yllw Factory",
@@ -2036,21 +2051,6 @@
    "neck": "yes",
    "why": "Ny i listan. Fullt utrustad Logic 220 med nackstöd, men ryggens höjd anges inte och med det högre priset plus frakt hamnar den över 10 000 kr, så fråga Yllw (010-209 09 03).",
    "missing": "2026-11-22T18:47:47.169Z"
-  },
-  {
-   "name": "RH Extend med arm- och nackstöd, svart",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681-15531/",
-   "store": "Rekomo",
-   "stock": "Slut",
-   "state": "out",
-   "tier": "Mycket bra",
-   "value": 5,
-   "price": 5125,
-   "note": "4 100 exkl. moms · skick 4/5 · 3 års garanti",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Slut sedan 21 nov kl. 11.45 (Ej i lager). Armstöd och Extend-nackstöd ingick för drygt 5 100 kr, bevaka om den kommer tillbaka."
   },
   {
    "name": "Kinnarps 6000/8000, ny klädsel, hög rygg, nackstöd",
@@ -2482,5 +2482,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-21T07:45:03.325Z"
+ "autoChecked": "2026-12-21T09:15:03.863Z"
 }
