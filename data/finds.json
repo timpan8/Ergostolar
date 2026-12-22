@@ -2200,7 +2200,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29144515/fa6ffde3-95b0-46fe-91a8-4292379c118f",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: bra skick, inget slitage på fotot"
+  "condNote": "säljaren: bra skick, inget slitage på fotot",
+  "img": "a82ebaa17fca81b21785022698235ab7"
  },
  "f198493f5": {
   "name": "UllmanStolen med nackstöd och armstöd, svart",
@@ -2221,7 +2222,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29112491/b67778e9-8665-4086-8efe-a5a34c59f897",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: mycket bra skick, inget slitage på fotot"
+  "condNote": "säljaren: mycket bra skick, inget slitage på fotot",
+  "img": "43856c6131e89d7dcdf2ea30b294d9be"
  },
  "f19a5b714": {
   "name": "Malmstolen 4000 Hög med viknackstöd och DUX-sits, svart",
@@ -2242,6 +2244,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29141571/29e7ca1f-ce5a-4482-8e1d-ff91f4264e50",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "inget synligt slitage på fotot"
+  "condNote": "inget synligt slitage på fotot",
+  "img": "2e2941539ecc9fbffcc9a139165bd4dc"
  }
 }
