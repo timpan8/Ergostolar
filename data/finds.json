@@ -2246,5 +2246,26 @@
   "condSrc": "foto",
   "condNote": "inget synligt slitage på fotot",
   "img": "2e2941539ecc9fbffcc9a139165bd4dc"
+ },
+ "fc164f345": {
+  "name": "Kinnarps 9000 med nackstöd, svart",
+  "url": "https://www.blocket.se/recommerce/forsale/item/29148823",
+  "store": "Blocket, privat, Spånga",
+  "stock": "1 st · hämtas i Spånga",
+  "state": "few",
+  "tier": "Premium",
+  "value": 5,
+  "price": 4100,
+  "note": "privat säljare · kan hjälpa till med transport inom Stockholm enligt annonsen",
+  "back": "pad",
+  "tall": true,
+  "neck": "yes",
+  "neckNote": "justerbart nackstöd, syns på fotot",
+  "why": "Ny annons 22 dec. Kinnarps 9000 (nyare modellen) med hög stoppad rygg, nackstöd och armstöd för 4 100 kr i Spånga – billigast av 9000-stolarna med nackstöd bland fynden, och säljaren erbjuder hjälp med transporten.",
+  "checked": "2026-12-22",
+  "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29148823/57682a09-2587-4594-a50a-7de9fb4355af",
+  "cond": "new",
+  "condSrc": "båda",
+  "condNote": "säljaren: superfint skick, inget slitage på fotot"
  }
 }
