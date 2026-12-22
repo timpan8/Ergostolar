@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 22 dec 2026, ca 08.15",
- "footer": "Kvällskollen 21 dec: inga prisändringar bland butiksstolarna och de tre toppvalen ligger kvar i lager till samma pris (AKIAB:s Logic 400 med nackstöd 6 000 kr, 2 i lager; BBS Extend 220 4 994 kr; BBS Logic 400 Elite 24/7 9 369 kr). Datorns kvällskontroll uteblev, så alla butikssidor, CDON (Coreza 24/7 kvar på 9 965 kr, Leap V2 8 563 och 7 618 kr, Aeron B 6 690 kr) och Lomax 24/7 Camira (6 749 kr, 9 i lager) är kollade för hand. Nytt bland fynden: en Malmstolen Classic 4000 med hög rygg, nackstöd och armstöd för 690 kr på Östermalm – men sitsens klädsel är tydligt sliten och behöver kläs om. Fyra fynd är borta: Kinnarps 9000 på Facebook (3 000 kr) är såld, och den mörkblå Kinnarps-stolen på Facebook samt två Kinnarps-stolar på Blocket (1 250 och 2 500 kr, Stockholm) är borttagna. Övriga fynd på Blocket, Facebook och Tradera finns kvar till samma pris.",
+ "footer": "Morgonkollen 22 dec: inga prisändringar bland butiksstolarna och de tre toppvalen ligger kvar i lager till samma pris (AKIAB:s Logic 400 med nackstöd 6 000 kr, 2 i lager; BBS Extend 220 4 994 kr; BBS Logic 400 Elite 24/7 9 369 kr). Två stolar är tillbaka i lager hos Rekomo: Savo Maxikon med nackstöd (6 125 kr, ett exemplar i Stockholm) och Kinnarps 6000/8000 med hög rygg (3 250 kr, 11 st). CDON (Coreza 24/7 9 965 kr, Leap V2 8 563 och 7 618 kr, Aeron B 6 690 kr) och Lomax 24/7 Camira (6 749 kr, 9 i lager) är kollade för hand och oförändrade. Tre nya fynd på Blocket: Kinnarps 8000 med integrerat nackstöd för 1 200 kr i Enskededalen, UllmanStolen med hög rygg och nackstöd för 1 000 kr i Hässelby och en välutrustad Malmstolen 4000 Hög för 4 000 kr utanför Uppsala (frakt får avtalas). Övriga fynd på Blocket, Facebook och Tradera finns kvar till samma pris; inget nytt som passar på Tradera eller Facebook.",
  "IN": [
   {
    "name": "Savo Maxikon med nackstöd",
@@ -15,7 +15,10 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Såld sedan förra kollen. Savo-chefsstol med nackstöd."
+   "why": "Tillbaka i lager 22 dec (ett exemplar i Stockholm). Savo-chefsstol med hög stoppad rygg och nackstöd.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "Kinnarps 6000/8000 (6240/8240), hög rygg, svart",
@@ -30,7 +33,10 @@
    "back": "pad",
    "tall": true,
    "neck": "unk",
-   "why": "Ny i listan. Billig Kinnarps med hög rygg och 3 års garanti, men nackstöd och klädsel anges inte. Samma stol med nackstöd N34 kostar 4 188 kr, så fråga Rekomo."
+   "why": "Tillbaka i lager 22 dec (11 st). Ny i listan. Billig Kinnarps med hög rygg och 3 års garanti, men nackstöd och klädsel anges inte. Samma stol med nackstöd N34 kostar 4 188 kr, så fråga Rekomo.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "Kinnarps 6000/8000 (6240/8240) med nackstöd N34",
@@ -45,7 +51,10 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Kinnarps i svart tyg med nackstöd enligt Rekomos lista och hög rygg enligt bildtexten, 11 i lager. Armstöd nämns inte, så fråga Rekomo."
+   "why": "Kinnarps i svart tyg med nackstöd enligt Rekomos lista och hög rygg enligt bildtexten, 11 i lager. Armstöd nämns inte, så fråga Rekomo.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "RH Extend med armstöd",
@@ -61,7 +70,10 @@
    "tall": true,
    "neck": "opt",
    "neckNote": "+1 868 kr",
-   "why": "Slut sedan 21 nov. Extend med armstöd, nackstöd kan köpas till."
+   "why": "Slut sedan 21 nov. Extend med armstöd, nackstöd kan köpas till.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "RH Extend med arm- och nackstöd, svart",
@@ -76,7 +88,10 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Slut sedan 21 nov kl. 11.45 (Ej i lager). Armstöd och Extend-nackstöd ingick för drygt 5 100 kr, bevaka om den kommer tillbaka."
+   "why": "Slut sedan 21 nov kl. 11.45 (Ej i lager). Armstöd och Extend-nackstöd ingick för drygt 5 100 kr, bevaka om den kommer tillbaka.",
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "säljaren: skick 4/5"
   },
   {
    "name": "RH Mereo 220, grå",
