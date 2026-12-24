@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 24 dec 2026, ca 12.45",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 24 dec 2026, ca 20.00",
  "footer": "Morgonkollen 24 dec: Ergoff Coreza 24/7 på CDON är nere på 9 962 kr med fri frakt igen (11 870 kr i går kväll) och ligger åter under budget. Alla andra butikspriser och lagersaldon är oförändrade, och de tre toppvalen finns kvar: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och BBS Logic 400 Elite 24/7 9 369 kr. Ett nytt Blocket-fynd: Malmstolen 4000 hög med nackstöd för 3 000 kr i Upplands Väsby. Alla tidigare fynd på Blocket, Tradera och Facebook finns kvar till samma pris. Inget nytt som passar på Tradera eller Facebook Marketplace.",
  "IN": [
   {
@@ -281,27 +281,6 @@
    "cond": "new",
    "condSrc": "text",
    "condNote": "Offeco: skick A, renoverad"
-  },
-  {
-   "name": "RH Logic 400 Elite 24/7, nya armstöd",
-   "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-logic-400-elite-nya-armstod-1",
-   "store": "BBS, Solna",
-   "stock": "I lager",
-   "state": "in",
-   "tier": "Premium",
-   "value": 5,
-   "price": 9369,
-   "note": "nypris 21 250 · testad och rengjord · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "neckNote": "",
-   "why": "RH:s 24/7-version av Logic 400 med hög stoppad rygg, nackstöd, luftpumpat svankstöd och nya armstöd. Ny i lager hos BBS i dag, under 10 000 kr.",
-   "h24": true,
-   "h24m": true,
-   "cond": "good",
-   "condSrc": "text",
-   "condNote": "BBS: testad och rengjord, nya armstöd"
   },
   {
    "name": "RH Extend 120, ny, nackstöd",
@@ -1393,6 +1372,27 @@
   }
  ],
  "OUT": [
+  {
+   "name": "RH Logic 400 Elite 24/7, nya armstöd",
+   "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-logic-400-elite-nya-armstod-1",
+   "store": "BBS, Solna",
+   "stock": "Slut",
+   "state": "out",
+   "tier": "Premium",
+   "value": 5,
+   "price": 9369,
+   "note": "nypris 21 250 · testad och rengjord · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna",
+   "back": "pad",
+   "tall": true,
+   "neck": "yes",
+   "neckNote": "",
+   "why": "RH:s 24/7-version av Logic 400 med hög stoppad rygg, nackstöd, luftpumpat svankstöd och nya armstöd. Ny i lager hos BBS i dag, under 10 000 kr.",
+   "h24": true,
+   "h24m": true,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "BBS: testad och rengjord, nya armstöd"
+  },
   {
    "name": "RH Extend 220 med nackstöd, nya armstöd",
    "url": "https://bbsmobler.se/sv/products/kontorsstol-rh-extend-220-nya-armstod",
@@ -2497,5 +2497,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-24T11:45:02.688Z"
+ "autoChecked": "2026-12-24T19:00:02.162Z"
 }
