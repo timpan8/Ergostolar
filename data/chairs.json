@@ -1,5 +1,5 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 23 dec 2026, ca 18.30",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 24 dec 2026, ca 07.45",
  "footer": "Kvällskollen 23 dec: Ergoff Coreza 24/7 på CDON har gått upp från 9 965 till 11 870 kr och ligger nu i gruppen 24/7-stolar strax över budget. Alla andra butikspriser och lagersaldon är oförändrade, och de tre toppvalen finns kvar: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och BBS Logic 400 Elite 24/7 9 369 kr. Två nya Blocket-fynd: Savo Ikon med nackstöd för 1 000 kr i Hägersten och Malmstolen 4000 hög med nackstöd för 2 500 kr i Lerum (kräver frakt). Kinnarps 8000 för 1 300 kr i Hägersten är borttagen från Blocket. Inget nytt som passar på Tradera eller Facebook Marketplace.",
  "IN": [
   {
@@ -60,7 +60,7 @@
    "name": "RH Extend med armstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681/",
    "store": "Rekomo",
-   "stock": "7 i lager",
+   "stock": "8 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 4,
@@ -79,7 +79,7 @@
    "name": "RH Extend med arm- och nackstöd, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-2681-15531/",
    "store": "Rekomo",
-   "stock": "7 i lager",
+   "stock": "8 i lager",
    "state": "in",
    "tier": "Mycket bra",
    "value": 5,
@@ -172,7 +172,7 @@
    "name": "RH Extend med nackstöd, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169-15531/",
    "store": "Rekomo",
-   "stock": "9 i lager",
+   "stock": "11 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 4,
@@ -209,7 +209,7 @@
    "name": "RH Extend, svart",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-11169/",
    "store": "Rekomo, Malmö",
-   "stock": "9 i lager",
+   "stock": "11 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -325,7 +325,7 @@
    "name": "HÅG H05, svart tyg",
    "url": "https://www.rekomo.se/produkt/kontorsstol-h05-5639/",
    "store": "Rekomo, Malmö",
-   "stock": "18 i lager",
+   "stock": "8 i lager",
    "state": "in",
    "tier": "Bra",
    "value": 3,
@@ -380,7 +380,7 @@
    "name": "RH Extend 220, arm- och nackstöd",
    "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
    "store": "Rekomo",
-   "stock": "183 i lager",
+   "stock": "151 i lager",
    "state": "in",
    "tier": "Premium",
    "value": 5,
@@ -2497,5 +2497,5 @@
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   }
  ],
- "autoChecked": "2026-12-23T17:30:03.919Z"
+ "autoChecked": "2026-12-24T06:45:02.789Z"
 }

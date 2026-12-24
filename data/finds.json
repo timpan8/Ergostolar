@@ -2287,7 +2287,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29162930/aace28df-d518-4611-8c29-0c387125620b",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: mycket fin och välvårdad; fotot utan slitage"
+  "condNote": "säljaren: mycket fin och välvårdad; fotot utan slitage",
+  "img": "ba7d85f843e7eda54c3f1def654bf1f1"
  },
  "fa13830c4": {
   "name": "Malmstolen Classic 4000 hög med nackstöd, svart",
@@ -2308,6 +2309,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29171172/58c8276e-c0ed-415b-b44b-204b9d6ecc43",
   "cond": "good",
   "condSrc": "foto",
-  "condNote": "fotot: hel klädsel, inget synligt slitage"
+  "condNote": "fotot: hel klädsel, inget synligt slitage",
+  "img": "672cad7fc676be6704625b3357b4f128"
  }
 }
