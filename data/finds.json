@@ -2399,7 +2399,8 @@
   "condSrc": "text",
   "condNote": "säljaren: bra skick men spruckna armstödsdynor",
   "h24": true,
-  "h24m": true
+  "h24m": true,
+  "img": "34731b71fee4ca6879ff4637c42a725b"
  },
  "f6f29a8a7": {
   "name": "Höganäs 280 med nackstöd, svart",
@@ -2420,6 +2421,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29189905/8878b0e7-8aac-4c9d-9bde-f64c440d96f6",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: som ny; inget slitage på fotot"
+  "condNote": "säljaren: som ny; inget slitage på fotot",
+  "img": "6fd68b0ca0c6f4e929397a025604da97"
  }
 }
