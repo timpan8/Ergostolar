@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 27 dec 2026, ca 08.45",
- "footer": "Kvällskollen 26 dec: inga priser eller lagersaldon har ändrats hos butikerna sedan i morse, och CDON-stolarna ligger kvar (Ergoff Coreza 24/7 9 918 kr). De tre toppvalen finns kvar: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). RH Logic 400 Elite 24/7 hos BBS är fortfarande slut. Två nya fynd: en KAB Director 24H på Tradera (utrop 13 500 kr, 13 999 kr med köparskydd, hämtas i Uppsala, auktion till 2 jan) och en RH Extend 220 med nackstöd på Blocket för 3 400 kr (står i Göteborg, frakt får ordnas med säljaren). Övriga fynd från Blocket, Tradera och Facebook Marketplace finns kvar till oförändrade priser.",
+ "footer": "Morgonkollen 27 dec: inga priser har ändrats sedan i går kväll och ingen stol har tagit slut. De tre toppvalen finns kvar: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). RH Logic 400 Elite 24/7 hos BBS är fortfarande slut. Ny i listan: Malmstolen Active R3 med hög rygg hos BBS för 4 994 kr, men utan armstöd och utan monterat nackstöd. Nytt fynd: Kinnarps 8000 Synchrone med nackstöd på Blocket för 2 500 kr, hämtas i Sundbyberg. KAB Director 24H på Tradera ligger kvar på utropspriset (13 999 kr med köparskydd, auktion till 2 jan).",
  "IN": [
   {
    "name": "Savo Maxikon med nackstöd",
@@ -1011,6 +1011,25 @@
    "cond": "good",
    "condSrc": "foto",
    "condNote": "foto: rent tyg, inget synligt slitage"
+  },
+  {
+   "name": "Malmstolen Active R3, hög rygg, terrakotta",
+   "url": "https://bbsmobler.se/sv/products/begagnad-kontorsstol-malmstolen-active-r3-hog-rygg-terrakotta",
+   "store": "BBS, Solna",
+   "stock": "I lager",
+   "state": "in",
+   "tier": "Mycket bra",
+   "value": 3,
+   "price": 4994,
+   "note": "inkl. moms · 6 mån garanti · leverans i hela Sverige eller hämtning i Solna · utan armstöd",
+   "back": "pad",
+   "tall": true,
+   "neck": "unk",
+   "neckNote": "inget nackstöd på fotot – fråga BBS om det går att montera",
+   "why": "Ny i listan 27 dec. Malmstolen Active R3 med hög stoppad rygg i terrakottafärgat tyg, ställbar rygghöjd och automatisk synkrongunga för 4 994 kr. Fotot visar inget slitage. Den saknar armstöd och har inget nackstöd monterat, så fråga BBS om det går att få till innan köp.",
+   "cond": "good",
+   "condSrc": "foto",
+   "condNote": "BBS-foto utan synligt slitage, testad och rengjord"
   }
  ],
  "UNV": [
@@ -2486,7 +2505,7 @@
    "label": "Mest stol för pengarna",
    "name": "HÅG H05 med nackstöd, blått tyg",
    "store": "BBS",
-   "text": "Nytt toppval sedan BBS RH Extend 220 tog slut 23 dec. HÅG H05 med stoppad hög rygg, nackstöd och armstöd för 2 750 kr inkl. moms hos BBS – billigaste märkesstolen med nackstöd i listan, mindre än hälften av Rekomos H05 med nackstöd (6 188 kr). Butiken beskriver inte skicket närmare, men fotot visar inget slitage. Vill du hellre ha en RH Extend: Rekomo har Extend med arm- och nackstöd för 5 125 kr (7 i lager, 3 års garanti, frakt tillkommer). Be-Ge Sverigestolen 814 med nackstöd finns också hos BBS för 3 744 kr (ett exemplar).",
+   "text": "Nytt toppval sedan BBS RH Extend 220 tog slut 23 dec. HÅG H05 med stoppad hög rygg, nackstöd och armstöd för 2 750 kr inkl. moms hos BBS – billigaste märkesstolen med nackstöd i listan, mindre än hälften av Rekomos H05 med nackstöd (6 188 kr). Butiken beskriver inte skicket närmare, men fotot visar inget slitage. Vill du hellre ha en RH Extend: Rekomo har Extend med arm- och nackstöd för 5 125 kr (8 i lager, 3 års garanti, frakt tillkommer). Be-Ge Sverigestolen 814 med nackstöd finns också hos BBS för 3 744 kr (ett exemplar).",
    "where": "BBS, Solna · i lager · 6 mån garanti · leverans i hela Sverige"
   },
   {
