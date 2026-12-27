@@ -2444,7 +2444,8 @@
   "cond": "new",
   "condSrc": "båda",
   "condNote": "säljaren: minimala spår; fotot utan slitage",
-  "h24": true
+  "h24": true,
+  "img": "c4bfa64e9de7e2ae118260d450c3b2e3"
  },
  "f4388827b": {
   "name": "RH Extend 220 med nackstöd, svart tyg",
@@ -2465,6 +2466,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29206509/8a9a3e54-d95c-4dde-aaab-f03722592e88",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: fint skick; fotot utan synligt slitage"
+  "condNote": "säljaren: fint skick; fotot utan synligt slitage",
+  "img": "151cf80946e168d97918cc1464552a76"
  }
 }
