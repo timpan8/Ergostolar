@@ -1,6 +1,6 @@
 {
- "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 29 dec 2026, ca 19.45",
- "footer": "Morgonkollen 29 dec: de tre toppvalen finns kvar till samma pris: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). Rekomos omklädda Kinnarps Plus med nackstöd har gått från 4 till 2 i lager. Nytt bland fynden: RH Extend 120 med nackstöd för 2 600 kr i Göteborg (kräver frakt, ett armstöd är lagat). Tre Blocket-fynd är borta: RH Logic 400 Bevakning 24/7 i Sundsvall, RH med nackstöd i Solna och den blå Kinnarps-stolen i Göteborg. RH Logic 400 Elite 24/7 hos BBS är fortfarande slut. KAB Director 24H på Tradera ligger kvar på 13 999 kr med köparskydd (auktion till 2 jan).",
+ "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 29 dec 2026, ca 21.00",
+ "footer": "Kvällskollen 29 dec: de tre toppvalen finns kvar till samma pris: AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). Nytt bland fynden är tre Kinnarps med nackstöd: en blå i nyskick enligt säljaren för 1 250 kr och en svart, lite sliten, för 1 000 kr, båda i Stockholm, samt en svart för 1 800 kr i Göteborg (kräver frakt). RH Mereo 220 i Märsta har sänkts från 2 500 till 2 400 kr. Tre Blocket-fynd är borta: Kinnarps i nyskick i Stockholm (2 500 kr), Malmstolen 4000 i Upplands Väsby och Malmstolen 4000 i Bälinge. Rekomos RH Extend 220 är borttagen ur listan: den är nu en beställningsvara för 17 089 kr inkl. moms (tidigare 8 625 kr), alltså över budget. RH Logic 400 Elite 24/7 hos BBS är fortfarande slut.",
  "IN": [
   {
    "name": "Kinnarps Capella, mörkgrå",
@@ -387,24 +387,6 @@
    "cond": "good",
    "condSrc": "text",
    "condNote": "renoverad av RP"
-  },
-  {
-   "name": "RH Extend 220, arm- och nackstöd",
-   "url": "https://www.rekomo.se/produkt/kontorsstol-extend-220-37802/",
-   "store": "Rekomo",
-   "stock": "Förbeställning",
-   "state": "in",
-   "tier": "Premium",
-   "value": 5,
-   "price": 8625,
-   "note": "6 900 exkl. moms · skick 5/5 · fri frakt över 5 000 exkl.",
-   "back": "pad",
-   "tall": true,
-   "neck": "yes",
-   "why": "Halva nypriset, stoppad sits, nackstöd ingår. Förbeställning: Rekomo räknar med att de kommer in vecka 48.",
-   "cond": "new",
-   "condSrc": "text",
-   "condNote": "Rekomo 5/5"
   },
   {
    "name": "Kinnarps 6000/8000, ny klädsel + armstöd",
@@ -2498,7 +2480,7 @@
    "label": "Bäst för dig",
    "name": "RH Logic 400 med nackstöd, mörkgrå",
    "store": "AKIAB",
-   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – billigaste butiksexemplaret med nackstöd i listan. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Billigare alternativ från Blocket (se fynden): Logic 4 med nackstöd och luftpumpat svankstöd i skick som ny för 3 100 kr i Södertälje, och servad Logic 400 i Kista för 4 995 kr med leverans inräknad.",
+   "text": "Logic 400 med hög stoppad rygg, justerbart nackstöd och svankstöd för 6 000 kr inkl. moms – billigaste butiksexemplaret med nackstöd i listan. Hämtas i Järfälla. Fråga om skick, armstöd och garanti innan köp. Billigare alternativ från Blocket (se fynden): blå Kinnarps med nackstöd i nyskick enligt säljaren för 1 250 kr i centrala Stockholm (ny 29 dec), Logic 4 med nackstöd och luftpumpat svankstöd i skick som ny för 3 100 kr i Södertälje, och servad Logic 400 i Kista för 4 995 kr med leverans inräknad.",
    "where": "AKIAB, Järfälla · få i lager · hämtning i Järfälla"
   },
   {
@@ -2516,5 +2498,5 @@
    "where": "Lomax, webbutik · 9 i lager · fri frakt · leverans 1–3 vardagar"
   }
  ],
- "autoChecked": "2026-12-29T18:45:32.802Z"
+ "autoChecked": "2026-12-29T20:00:02.685Z"
 }
