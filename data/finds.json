@@ -2382,8 +2382,8 @@
   "name": "RH Logic 400 Bevakning 24/7 med nackstöd, mörkgrå",
   "url": "https://www.blocket.se/recommerce/forsale/item/29188541",
   "store": "Blocket, privat, Sundsvall",
-  "stock": "1 st · Sundsvall (frakt krävs)",
-  "state": "few",
+  "stock": "Såld eller borttagen",
+  "state": "out",
   "tier": "Premium",
   "value": 4,
   "price": 1500,
@@ -2393,7 +2393,7 @@
   "neck": "yes",
   "neckNote": "nackstöd i svart skinn, justerbart i höjd och djup (enligt säljaren, syns på fotot)",
   "why": "Ny 25 dec. Enligt säljaren Logic 400 i bevakningsutförandet, byggt för bruk dygnet runt, med slitstarkt 24/7-tyg, nackstöd och luftpumpat svankstöd – för 1 500 kr. Mekaniken fungerar och tyget är helt, men ytskiktet på båda armstöden har spruckit och släppt (nya dynor finns som reservdel). Den står i Sundsvall, så köpet hänger på att säljaren går med på att skicka den; räkna med några hundra kronor i frakt.",
-  "checked": "2026-12-25",
+  "checked": "2026-12-29",
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29188541/eed1d756-0db1-4456-a58e-3ebcf1026cce",
   "cond": "worn",
   "condSrc": "text",
@@ -2495,8 +2495,8 @@
   "name": "RH med nackstöd och armstöd, svart tyg (ser ut som Logic 400)",
   "url": "https://www.blocket.se/recommerce/forsale/item/29224252",
   "store": "Blocket, privat, Solna",
-  "stock": "1 st · Solna",
-  "state": "few",
+  "stock": "Såld eller borttagen",
+  "state": "out",
   "tier": "Mycket bra",
   "value": 5,
   "price": 1200,
@@ -2506,7 +2506,7 @@
   "neck": "yes",
   "neckNote": "nackstöd monterat (syns på fotot)",
   "why": "Ny 27 dec. RH-stol med hög stoppad rygg, nackstöd och justerbara armstöd i svart tyg för 1 200 kr, nära till hands i Solna. Säljaren skriver bara \"RH\"; rygg och nackstöd på fotot ser ut som en Logic 400, men fråga efter modell. Skicket anges som okej, synligt använd – armstöden är inplastade på fotot, så be om en bild på dem.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29224252/89849b72-0d85-4b44-af57-3a98edb0a71a",
   "cond": "good",
   "condSrc": "båda",
@@ -2576,7 +2576,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29233600/ae44bedc-99bd-443f-9756-3e15b4617c55",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nyskick, inga skador; fotot utan slitage"
+  "condNote": "säljaren: nyskick, inga skador; fotot utan slitage",
+  "img": "6529bd676e93f61a4178d0a2bd88434c"
  },
  "fc2daa3aa": {
   "state": "in",
@@ -2597,7 +2598,8 @@
   "photoUrl": "https://scontent.fbma6-1.fna.fbcdn.net/v/t39.84726-6/981976352_4663081050630845_7158305241352232772_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=kII_-95fcc0Q7kNvwForVRO&_nc_oc=AdrRZJ8VdKBr0Z118B8gFI-mzugQ8-PMldJmWrDPxu4AYouKNBzHzcdTtAGr0W4Bn84&_nc_zt=14&_nc_ht=scontent.fbma6-1.fna&_nc_gid=uUTq3UYQo4v8lV1EL_bh3w&_nc_ss=7b3a8&oh=00_AQYy1kyta9-Uzr-daPA7ssPmes9janEtdOckNOXcv22qQA&oe=6B388330",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: använd, som ny"
+  "condNote": "säljaren: använd, som ny",
+  "img": "4496191f05997065d4054f2892567d69"
  },
  "f812de6d1": {
   "state": "few",
@@ -2618,18 +2620,19 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29232463/43385c07-2f32-49ed-a6f4-d3991f19d134",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: bra skick, tyget något noppigt"
+  "condNote": "säljaren: bra skick, tyget något noppigt",
+  "img": "ae5b142b6cb55c1bff93dfe4fd3f6623"
  },
  "f4b0ea894": {
-  "state": "few",
+  "state": "out",
   "back": "pad",
   "tall": true,
   "neck": "yes",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "name": "Kinnarps med nackstöd, hög rygg, blå",
   "url": "https://www.blocket.se/recommerce/forsale/item/29233603",
   "store": "Blocket, privat, Göteborg",
-  "stock": "1 st · står i Göteborg",
+  "stock": "Såld eller borttagen",
   "tier": "Mycket bra",
   "value": 3,
   "price": 1500,
@@ -2640,5 +2643,28 @@
   "cond": "good",
   "condSrc": "båda",
   "condNote": "säljaren: bra skick, varsamt använd"
+ },
+ "fa874856e": {
+  "name": "RH Extend 120 med nackstöd, svart tyg",
+  "url": "https://www.blocket.se/recommerce/forsale/item/29253360",
+  "store": "Blocket, privat, Göteborg",
+  "stock": "1 st · Göteborg (frakt krävs)",
+  "state": "few",
+  "tier": "Mycket bra",
+  "value": 3,
+  "price": 2600,
+  "note": "privat säljare i Göteborg · frakt tillkommer och är inte bekräftad – be om Blockets frakt med köpskydd · ena armstödet är lagat",
+  "back": "pad",
+  "tall": true,
+  "neck": "yes",
+  "neckNote": "justerbart nackstöd monterat (syns på fotot)",
+  "why": "Ny 29 dec. RH Extend 120 med hög stoppad rygg, justerbart nackstöd, sittdjup och armstöd för 2 600 kr. Ena armstödet är reparerat, i övrigt fungerar allt enligt säljaren. Den står i Göteborg, så köpet hänger på att säljaren går med på att skicka den. Titta på bilden av armstödet först.",
+  "checked": "2026-12-29",
+  "photoUrl": "https://images.blocketcdn.se/dynamic/1280w/item/29253360/2415209a-faa5-4e24-8afd-8998c94ac5f4",
+  "cond": "good",
+  "condSrc": "båda",
+  "condNote": "säljaren: bra skick, ena armstödet reparerat",
+  "h24m": false,
+  "img": "0fad4eda9ff5f6a1e0de49739d80593d"
  }
 }
