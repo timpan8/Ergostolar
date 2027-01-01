@@ -2752,7 +2752,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29300275/3ce93169-a2bb-4b4e-b2ae-0a1a44dc2258",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: mycket fint skick, sparsamt använd"
+  "condNote": "säljaren: mycket fint skick, sparsamt använd",
+  "img": "af9da9da6db070358b3ddf021542d38f"
  },
  "f501a9b36": {
   "name": "Kontorsstol med nackstöd och armstöd, svart tyg (märke ej angivet)",
@@ -2773,6 +2774,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29301575/e30a5745-9a72-4ac4-b35e-1c92a422b668",
   "cond": "worn",
   "condSrc": "text",
-  "condNote": "säljaren: sitsen något missfärgad"
+  "condNote": "säljaren: sitsen något missfärgad",
+  "img": "e11c2c97e0b1868d86b3958238fb72bc"
  }
 }
