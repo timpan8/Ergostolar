@@ -2796,7 +2796,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29317914/d727a975-e3b7-4b22-b8e1-e244107fcc61",
   "cond": "good",
   "condSrc": "båda",
-  "condNote": "säljaren: fint skick, mindre bruksspår"
+  "condNote": "säljaren: fint skick, mindre bruksspår",
+  "img": "18b7552c7b42bebbab28333fcad1c042"
  },
  "f29807126": {
   "name": "Kinnarps 9000 med nackstöd, svart tyg",
@@ -2817,7 +2818,8 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29318850/3526e0c9-5894-4306-84bf-48ea5c91bdbe",
   "cond": "new",
   "condSrc": "båda",
-  "condNote": "säljaren: nytt skick; inget slitage på fotot"
+  "condNote": "säljaren: nytt skick; inget slitage på fotot",
+  "img": "421c7a0573f3b160250eb6f92b8e6144"
  },
  "ffa199c35": {
   "name": "Malmstolen Active R3, hög rygg, nackstöd och armstöd, grå (ny)",
@@ -2838,6 +2840,7 @@
   "photoUrl": "https://images.blocketcdn.se/dynamic/480w/item/29309286/ad141c24-1c55-4b37-9f27-486c6d856079",
   "cond": "new",
   "condSrc": "text",
-  "condNote": "säljaren: helt ny (bilden är en produktbild)"
+  "condNote": "säljaren: helt ny (bilden är en produktbild)",
+  "img": "776a37c858fcb188b077bea48ddef17b"
  }
 }
