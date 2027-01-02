@@ -1,6 +1,6 @@
 {
  "eyebrow": "Begagnat & renoverat · leverans till Stockholm · kollat 2 jan 2027, ca 08.45",
- "footer": "Kvällskollen 1 jan: tre nya fynd på Blocket. Kinnarps 8000 med nackstöd i röd klädsel för 1 800 kr i Södertälje (skick som ny enligt säljaren), Kinnarps 9000 med nackstöd för 2 000 kr i Arlöv (anges som helt ny, frakt tillkommer) och en ny Malmstolen Active R3 med hög rygg och nackstöd för 3 800 kr i Lund (frakt tillkommer). Två fynd är borta: RH Extend 220 med nackstöd i Göteborg (3 400 kr) och Kinnarps 8000 i Bromma (1 200 kr). De tre toppvalen finns kvar till samma pris – AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). Inga prisändringar i butikerna; CDON-stolarna är kollade för hand (Coreza 24/7 9 933 kr). KAB Director 24H på Tradera har fortfarande inga bud – auktionen slutar i morgon 2 jan 13.35.",
+ "footer": "Morgonkollen 2 jan: lugnt dygn. Inga prisändringar och inget slutsålt i butikerna, och de tre toppvalen finns kvar till samma pris – AKIAB:s Logic 400 med nackstöd 6 000 kr (2 i lager), HÅG H05 med nackstöd hos BBS 2 750 kr och Lomax 24/7 Camira 6 749 kr (9 i lager). Bland fynden har Kinnarps-stolen med nackstöd i Göteborg sänkts från 1 800 till 1 500 kr (frakt tillkommer och är inte bekräftad). Inga nya stolar som passar på Blocket, Tradera eller Facebook; en ny Facebook-annons i Täby (Kinnarps 8000 Synchrone, 1 300 kr) är samma stol som redan finns bland fynden från Tradera för 1 200 kr. CDON-stolarna är kollade för hand och oförändrade (Coreza 24/7 9 933 kr). KAB Director 24H på Tradera har fortfarande inga bud – auktionen slutar i dag 13.35. Fyra Rekomo-stolar som saknade skickbedömning har fått en (tre Logic 400 i skick 4 av 5, Kinnarps Plus omklädd i skick 5 av 5).",
  "IN": [
   {
    "name": "RH Logic 400 med nackstöd och armstöd",
@@ -15,8 +15,11 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Nackstöd och armstöd ingår enligt produktlistan. Visas som ej i lager och priset har höjts.",
-   "h24m": true
+   "why": "Nackstöd och armstöd ingår enligt produktlistan. 2 i lager hos Rekomo, skick 4 av 5.",
+   "h24m": true,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 4 av 5"
   },
   {
    "name": "RH Logic 400 med nackstöd, svart tyg",
@@ -31,8 +34,11 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Ny i listan, men ej i lager. Logic 400 i tyg med Logic-nackstöd enligt Rekomos lista, bevaka.",
-   "h24m": true
+   "why": "Logic 400 i svart tyg med Logic-nackstöd och svankpump enligt Rekomos lista. 19 i lager, skick 4 av 5.",
+   "h24m": true,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 4 av 5"
   },
   {
    "name": "RH Logic 400 med läder-nackstöd",
@@ -48,7 +54,10 @@
    "tall": true,
    "neck": "yes",
    "why": "",
-   "h24m": true
+   "h24m": true,
+   "cond": "good",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 4 av 5, nytt nackstöd i läder"
   },
   {
    "name": "Kinnarps Capella, mörkgrå",
@@ -81,7 +90,10 @@
    "back": "pad",
    "tall": true,
    "neck": "yes",
-   "why": "Kläs om vid beställning, cirka 4 veckors leverans. Bevaka, den passar dig mycket bra."
+   "why": "Kläs om vid beställning, cirka 4 veckors leverans. Bevaka, den passar dig mycket bra.",
+   "cond": "new",
+   "condSrc": "text",
+   "condNote": "Rekomo: skick 5 av 5, kläs om i nytt tyg"
   },
   {
    "name": "Savo Maxikon med nackstöd",
